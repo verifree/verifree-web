@@ -3358,3 +3358,9 @@ p.aviso {
 .texto .texto-boton { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; margin-block: 1.25rem; }
 .texto .texto-boton .btn { color: var(--negro); text-decoration: none; }
 .texto .texto-boton span { color: var(--tinta-3); font-size: 0.9375rem; }.planes .plan > .acciones { align-self: start; }
+/* Preguntas: un apartado por programa, con su índice arriba */
+.faq-indice { margin-top: 1.25rem; font-weight: 600; }
+.faq-apartado { max-width: 52rem; margin: clamp(3rem, 6vw, 4.5rem) auto 1.25rem; font-size: clamp(1.625rem, 1.2vw + 1.2rem, 2.25rem); letter-spacing: -0.02em; scroll-margin-top: 6rem; }
+.faq-apartado:first-child { margin-top: 0; }
+.faq-indice a + a { margin-left: 0; }
+.faq-apartado-contabilidad { color: var(--verde); }
