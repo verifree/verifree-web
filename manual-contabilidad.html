@@ -87,6 +87,7 @@
         <li><a href="#diario">Diario y Mayor</a></li>
         <li><a href="#plan">Plan contable</a></li>
         <li><a href="#informes">Informes</a></li>
+        <li><a href="#amortizaciones">Amortizaciones</a></li>
         <li><a href="#modelos">Modelos AEAT</a></li>
         <li><a href="#cierre">Cierre del ejercicio</a></li>
         <li><a href="#herramientas">Herramientas</a></li>
@@ -130,7 +131,7 @@
         <p>Arriba, la empresa abierta y el botón <strong>Nueva entrada</strong>: es el único sitio donde se apunta algo nuevo, sea una factura, un cobro, un pago o un asiento (ver <a href="#entrada">Nueva entrada</a>). Todo lo demás es para consultar. Debajo, tres grupos:</p>
         <dl>
           <dt>Libros e informes</dt>
-          <dd>El <a href="#diario">Diario</a>, que es lo que se ve al abrir la empresa; <a href="#facturas">Facturas emitidas y Facturas recibidas</a>; e <a href="#informes">Informes</a>: Mayor, Sumas y saldos, Balance, Pérdidas y ganancias y Amortizaciones.</dd>
+          <dd>El <a href="#diario">Diario</a>, que es lo que se ve al abrir la empresa; <a href="#facturas">Facturas emitidas y Facturas recibidas</a>; <a href="#amortizaciones">Amortizaciones</a>, el libro de los bienes; e <a href="#informes">Informes</a>: Mayor, Sumas y saldos, Balance y Pérdidas y ganancias.</dd>
           <dt>Hacienda y cierre</dt>
           <dd><a href="#modelos">Modelos AEAT</a> y <a href="#cierre">Cierre del ejercicio</a>: lo que tiene plazo y se presenta fuera.</dd>
           <dt>Sistema</dt>
@@ -275,20 +276,22 @@
           <dd>El balance de comprobación desde el 1 de enero hasta el final del trimestre que elijas, o el año entero: cada grupo con sus subgrupos y sus cuentas y, con <strong>Con las subcuentas</strong>, cada subcuenta. Al pie, si cuadran el debe y el haber.</dd>
           <dt>Balance y Pérdidas y ganancias</dt>
           <dd>Los modelos de las pymes, con sus letras y sus números, en cualquier fecha y al lado del año anterior en la misma fecha. Con <strong>Con las cuentas</strong>, debajo de cada partida sus subcuentas. Al pie del balance, si cuadra; en pérdidas y ganancias, el resultado dicho con palabras («Beneficio de 26.968,53 €»).</dd>
-          <dt>Amortizaciones</dt>
-          <dd>El libro de los bienes que se amortizan, para quien quiera llevarlo: no es obligatorio, basta con que la amortización esté apuntada.</dd>
         </dl>
         <figure class="captura">
           <img src="capturas-contabilidad/balance.png" alt="Balance de pymes a 31 de diciembre, al lado del año anterior, con el activo y el patrimonio neto y el pasivo cuadrados al pie" width="1920" height="1140" loading="lazy">
           <figcaption>Datos de ejemplo.</figcaption>
         </figure>
-        <h3>El libro de amortizaciones</h3>
+      </section>
+
+      <section id="amortizaciones">
+        <h2>9. Amortizaciones</h2>
+        <p>El libro de los bienes que se amortizan, para quien quiera llevarlo: no es obligatorio, basta con que la amortización esté apuntada. Está en la barra, con los libros.</p>
         <p><strong>Nuevo bien</strong> pide la factura de compra, si está entre las recibidas (y de ella salen la cuenta, la fecha y el coste), qué es, la cuenta, desde cuándo funciona, el coste y el porcentaje al año. Al elegir la cuenta te dice el máximo de la tabla de Hacienda y lo propone. Un bien que viene de antes puede traer lo ya amortizado hasta el 31 de diciembre de un año. Cuando deja de estar (vendido, roto), se da de baja en su ventana, con la fecha y el motivo; el asiento de la baja se escribe a mano.</p>
         <p>Se calcula en línea recta, por los días que ha funcionado cada año. Debajo de la tabla, la amortización del año y si está apuntada; si no, <strong>Apuntar la amortización de 2026</strong> abre el editor con el asiento escrito el 31 de diciembre, para revisarlo y guardarlo. Si los bienes de una subcuenta no suman lo que tiene, lo avisa en ámbar.</p>
       </section>
 
       <section id="modelos">
-        <h2>9. Modelos AEAT</h2>
+        <h2>10. Modelos AEAT</h2>
         <p>Cada modelo da sus casillas con el número delante, tal como salen de tu contabilidad, para copiarlas en la sede de la AEAT. El programa no presenta nada, y lo que no sale de los libros (las deducciones, los ajustes, la prorrata, las importaciones) se completa en la sede.</p>
         <p>La portada enseña solo los modelos que usa tu empresa, cada uno con el periodo que toca, el resultado y el plazo, en tres grupos: <strong>Toca presentar ahora</strong>, <strong>Cada trimestre</strong> y <strong>Cada año</strong>. El 111 aparece al apuntar la primera nómina o el primer profesional con retención; el 349, la primera compra o venta sin IVA a una empresa de la Unión Europea. <strong>Ver todos los modelos</strong> enseña también los demás.</p>
         <dl>
@@ -325,7 +328,7 @@
       </section>
 
       <section id="cierre">
-        <h2>10. Cierre del ejercicio</h2>
+        <h2>11. Cierre del ejercicio</h2>
         <p>La portada tiene los pasos de cada año en el orden en que se hacen: cerrar el año, legalizar los libros y, en una sociedad, depositar las cuentas, cada uno con cómo está y su plazo.</p>
         <h3>Cierre del año</h3>
         <p>Antes de cerrar, la pantalla dice lo que conviene mirar, en ámbar y sin impedir nada: el resultado del año, si falta el cierre del IVA de algún trimestre, la amortización y, en una sociedad con beneficio, el impuesto. Debajo, los tres asientos que se escribirán, con sus importes: el 31 de diciembre, la <strong>regularización</strong> (los gastos y los ingresos, a la 129) y el <strong>cierre</strong>; y el 1 de enero siguiente, la <strong>apertura</strong>.</p>
@@ -338,7 +341,7 @@
       </section>
 
       <section id="herramientas">
-        <h2>11. Herramientas</h2>
+        <h2>12. Herramientas</h2>
         <h3 id="importar">Importar facturas emitidas</h3>
         <p>Trae de golpe las facturas emitidas desde el libro registro de facturas expedidas en el formato de la AEAT, el Excel que exportan los programas de facturación. Sirve para ponerte al día o para empezar con un año ya facturado.</p>
         <ol>
@@ -362,7 +365,7 @@
       </section>
 
       <section id="copias">
-        <h2>12. Copias de seguridad</h2>
+        <h2>13. Copias de seguridad</h2>
         <p>Tus datos están solo en tu ordenador, y conservarlos es cosa de la empresa: los libros se guardan seis años. Las copias se hacen a mano, en <strong>Herramientas › Copias de seguridad</strong>:</p>
         <ul>
           <li><strong>Hacer una copia…</strong> guarda todas tus empresas en un ZIP donde elijas: un disco externo, una memoria USB o tu nube. No hace falta cerrar el programa. Si pasa un mes sin hacerla, una banda arriba te lo recuerda.</li>
