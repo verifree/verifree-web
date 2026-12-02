@@ -2091,6 +2091,11 @@ summary::-webkit-details-marker {
   border-bottom: 0;
 }
 
+.tabla th:nth-child(1),
+.tabla th:nth-child(2) { width: 25%; }
+.tabla th:nth-child(3),
+.tabla th:nth-child(4) { width: 17%; }
+
 .tabla thead th {
   color: var(--tinta);
   font-weight: 620;
@@ -2967,6 +2972,16 @@ p.aviso {
     border-bottom: 0;
   }
 
+  /* La comparativa: «Qué comparamos» estrecha, para que VeriFree se vea entera sin deslizar */
+  .tabla {
+    min-width: 0;
+    width: 46rem;
+    table-layout: fixed;
+  }
+
+  .tabla th:nth-child(1) { width: 8rem; }
+  .tabla th:nth-child(2) { width: 12.5rem; }
+
   .faq-respuesta {
     padding-right: 0;
   }
@@ -3347,6 +3362,7 @@ p.aviso {
 .sin-pagar { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
 /* Los botones de las tarjetas de Precios, del mismo ancho y centrados, no de lado a lado */
 .planes .plan > .btn { width: 17rem; max-width: 100%; justify-self: center; }
+@media (max-width: 480px) { .planes .plan > .btn { width: 19rem; padding-inline: 1rem; } }
 /* Descargar: tres tarjetas en una pieza (Contabilidad, la demostración y Facturación) */
 .planes-tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .plan-contabilidad + .plan-libre { border-left: 0; }
@@ -3355,6 +3371,8 @@ p.aviso {
 }.plan-contabilidad .plan-beneficios a { color: var(--blanco); }
 /* Descargar: el enlace bajo los botones de una tarjeta, y el botón dentro del texto */
 .plan-enlace { flex-basis: 100%; margin-top: 0.15rem; color: var(--tinta-2); font-size: 0.9375rem; text-align: center; }
+/* En el móvil los botones van en columna: el enlace, debajo, sin ocupar todo el alto */
+@media (max-width: 760px) { .plan-enlace { flex-basis: auto; } }
 .texto .texto-boton { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; margin-block: 1.25rem; }
 .texto .texto-boton .btn { color: var(--negro); text-decoration: none; }
 .texto .texto-boton span { color: var(--tinta-3); font-size: 0.9375rem; }.planes .plan > .acciones { align-self: start; }
@@ -3363,4 +3381,5 @@ p.aviso {
 .faq-apartado { max-width: 52rem; margin: clamp(3rem, 6vw, 4.5rem) auto 1.25rem; font-size: clamp(1.625rem, 1.2vw + 1.2rem, 2.25rem); letter-spacing: -0.02em; scroll-margin-top: 6rem; }
 .faq-apartado:first-child { margin-top: 0; }
 .faq-indice a + a { margin-left: 0; }
+.faq-indice a, .sin-corte { white-space: nowrap; }
 .faq-apartado-contabilidad { color: var(--verde); }
