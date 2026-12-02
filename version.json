@@ -1,0 +1,11 @@
+{
+  "Version": "2026.12.2",
+  "Fecha": "2026-12-02",
+  "Novedades": [
+    "Primera versión oficial de VeriFree Facturación."
+  ],
+  "ExigidaPorLaAeat": false,
+  "Descarga": "https://github.com/verifree/verifree-facturacion/releases/download/v2026.12.2/VeriFreeFacturacion-instalador.exe",
+  "Sha256": "32EC0C71939DC67228483A359D46246D48A4CFBF86D2E463F161A1D320B339FE",
+  "Firma": "TCgXBr8wWnVDxWVu1FOMKiRuSRI2voM+onL8OF0JcOGueRYu6AUS7OTI0Ev++QLgobJ1/1TKM9mFsegVmTee/A=="
+}

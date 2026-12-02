@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manual de uso · VeriFree Contabilidad</title>
+<meta name="description" content="Manual de VeriFree Contabilidad: la empresa, las facturas, los cobros y los pagos, el diario, los informes, los modelos de la AEAT, el cierre del año, el extracto del banco y las copias de seguridad.">
+<meta property="og:title" content="Manual de uso · VeriFree Contabilidad">
+<meta property="og:description" content="Manual de VeriFree Contabilidad: la empresa, las facturas, los cobros y los pagos, el diario, los informes, los modelos de la AEAT, el cierre del año, el extracto del banco y las copias de seguridad.">
+<meta property="og:image" content="https://verifree.es/icono.png">
+<meta property="og:url" content="https://verifree.es/manual-contabilidad.html">
+<link rel="canonical" href="https://verifree.es/manual-contabilidad.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" type="image/svg+xml" href="icono-contabilidad.svg">
+<link rel="alternate icon" type="image/png" href="icono.png">
+<link rel="apple-touch-icon" href="icono.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="fuentes/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="marco">
+    <a class="marca" href="./">
+      <img src="icono.svg" alt="Logotipo VeriFree" width="28" height="28">
+      VeriFree
+    </a>
+    <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+      <div class="menu-grupo">
+        <a href="contabilidad.html">Contabilidad</a>
+        <button type="button" class="menu-boton" aria-expanded="false" aria-controls="submenu-contabilidad" aria-label="Más de Contabilidad"></button>
+        <div class="submenu" id="submenu-contabilidad">
+          <a href="contabilidad.html">Qué hace</a>
+          <a href="manual-contabilidad.html">Manual</a>
+          <a href="descargar.html#contabilidad">Descargar</a>
+        </div>
+      </div>
+      <div class="menu-grupo">
+        <a href="facturacion.html">Facturación</a>
+        <button type="button" class="menu-boton" aria-expanded="false" aria-controls="submenu-facturacion" aria-label="Más de Facturación"></button>
+        <div class="submenu" id="submenu-facturacion">
+          <a href="facturacion.html">Qué hace</a>
+          <a href="garantia.html">Garantía legal</a>
+          <a href="manual.html">Manual</a>
+          <a href="descargar.html#facturacion">Descargar</a>
+        </div>
+      </div>
+      <a href="precios.html">Precios</a>
+      <div class="menu-grupo">
+        <button type="button" class="menu-boton" aria-expanded="false" aria-controls="submenu-ayuda">Ayuda</button>
+        <div class="submenu" id="submenu-ayuda">
+          <a href="preguntas.html">Preguntas</a>
+          <a href="guias.html">Guías de VERI*FACTU</a>
+          <a href="manual-contabilidad.html">Manual de Contabilidad</a>
+          <a href="manual.html">Manual de Facturación</a>
+        </div>
+      </div>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="cabecera-acciones">
+      <a class="btn btn-primario btn-sm cabecera-accion" href="descargar.html">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Descargar
+      </a>
+      <button type="button" class="btn-hamburguesa" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+        <span class="linea-hamb"></span>
+        <span class="linea-hamb"></span>
+        <span class="linea-hamb"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="manual">
+  <div class="marco">
+    <nav class="indice" aria-label="Índice del manual">
+      <p>Índice</p>
+      <ol>
+        <li><a href="#instalar">Instalar</a></li>
+        <li><a href="#empresa">Crear la empresa</a></li>
+        <li><a href="#barra">La barra lateral</a></li>
+        <li><a href="#entrada">Nueva entrada</a></li>
+        <li><a href="#facturas">Facturas emitidas y recibidas</a></li>
+        <li><a href="#diario">Diario y Mayor</a></li>
+        <li><a href="#plan">Plan contable</a></li>
+        <li><a href="#informes">Informes</a></li>
+        <li><a href="#modelos">Modelos AEAT</a></li>
+        <li><a href="#cierre">Cierre del ejercicio</a></li>
+        <li><a href="#herramientas">Herramientas</a></li>
+        <li><a href="#copias">Copias de seguridad</a></li>
+      </ol>
+    </nav>
+
+    <article class="texto">
+      <h1>Manual de usuario</h1>
+      <p class="intro">Todo lo necesario para llevar la contabilidad con VeriFree Contabilidad, en el orden en que lo vas a necesitar.</p>
+      <p class="aviso">VeriFree Contabilidad es para sociedades pequeñas y autónomos en el régimen general del IVA, con el plan general de contabilidad de pymes. No sirve para el criterio de caja: el IVA de cada factura va al trimestre de su fecha, no al de su cobro o su pago.</p>
+
+      <section id="instalar">
+        <h2>1. Instalar</h2>
+        <p>VeriFree Contabilidad se instala con su instalador, <span class="ruta">VeriFreeContabilidad-instalador.exe</span>, que se descarga en la página <a href="contabilidad.html#descargar">Descargar</a>. Es gratis: no necesita licencia, tampoco la de VeriFree Facturación. Funciona en Windows 10 u 11 de 64 bits y lleva dentro todo lo que necesita. Para instalarlo:</p>
+        <ol>
+          <li>Abre <span class="ruta">VeriFreeContabilidad-instalador.exe</span>. Si Windows SmartScreen muestra un aviso, pulsa <strong>Más información</strong> y después <strong>Ejecutar de todas formas</strong>.</li>
+          <li>Windows te pregunta si permites que haga cambios en el equipo: pulsa <strong>Sí</strong>. VeriFree Contabilidad se instala en «Archivos de programa», para todos los usuarios del equipo.</li>
+          <li>Sigue los pasos del instalador. Al terminar se abre, y desde entonces lo tienes en el menú Inicio como «VeriFree Contabilidad».</li>
+        </ol>
+        <p>Tus datos se guardan aparte del programa, en la carpeta VeriFree de tu usuario de Windows (<span class="ruta">C:\Users\&lt;tu usuario&gt;\VeriFree\Contabilidad</span>), con una carpeta por empresa con el nombre de su NIF. Cada usuario de Windows tiene los suyos. Dónde están te lo dice <strong>Acerca de</strong>, con <strong>Abrir la carpeta</strong>.</p>
+        <h3>Cómo actualizar a una nueva versión</h3>
+        <p>Descarga el instalador de la versión nueva y ábrelo, con el programa cerrado. Tus datos no se tocan. La versión que tienes se ve al pie de la barra lateral y en <strong>Acerca de</strong>.</p>
+        <h3>Desinstalar</h3>
+        <p>En <strong>Configuración de Windows › Aplicaciones</strong>. Quita el programa, nunca tus datos: si lo vuelves a instalar, los encontrarás como estaban.</p>
+      </section>
+
+      <section id="empresa">
+        <h2>2. Crear la empresa</h2>
+        <p>La primera vez, el programa pide el NIF y el nombre de la empresa, y nada más: las cuentas se crean solas al escribir los asientos. Si vienes de otro equipo, pulsa <strong>Restaurar una copia…</strong> en lugar de crearla (ver <a href="#copias">Copias de seguridad</a>).</p>
+        <p>El NIF dice si la empresa es de un autónomo o una sociedad, y con eso, qué ves: un autónomo tiene el 130 y la renta; una sociedad, el 200, el 202 y el depósito de cuentas.</p>
+        <h3>Varias empresas y sus datos</h3>
+        <p>Arriba de la barra lateral está la empresa abierta. Púlsala para cambiar a otra, crear una nueva o abrir <strong>Datos de la empresa…</strong>, donde se cambia el nombre. El NIF se ve, pero no se cambia: con otro NIF, se crea otra empresa. No hay pantalla de configuración: lo poco que el programa necesita saber se elige donde se usa, y lo recuerda.</p>
+        <p><strong>Si eres autónomo</strong>, en esa misma ventana eliges tu actividad, que tus libros de IVA e IRPF llevan en cada línea: búscala por lo que es («abogado», «ferretería») o por su epígrafe («653.3»). Si es el alquiler de un inmueble, también dónde está y su referencia catastral. Las actividades agrícolas, ganaderas, forestales y pesqueras no están.</p>
+        <h3>Borrar una empresa</h3>
+        <p><strong>Borrar esta empresa…</strong>, al pie de <strong>Datos de la empresa…</strong>, la quita de este equipo. Si tiene asientos, antes te pide guardar una copia con solo esa empresa (<strong>Guardar y borrar…</strong>), y si cancelas no se borra: los libros se conservan seis años desde el último asiento, también si dejas la actividad (Código de Comercio, art. 30), y esa copia es lo que entregas a quien la lleve después. Se restaura como cualquier otra.</p>
+      </section>
+
+      <section id="barra">
+        <h2>3. La barra lateral</h2>
+        <p>Arriba, la empresa abierta y el botón <strong>Nueva entrada</strong>: es el único sitio donde se apunta algo nuevo, sea una factura, un cobro, un pago o un asiento (ver <a href="#entrada">Nueva entrada</a>). Todo lo demás es para consultar. Debajo, tres grupos:</p>
+        <dl>
+          <dt>Libros e informes</dt>
+          <dd>El <a href="#diario">Diario</a>, que es lo que se ve al abrir la empresa; <a href="#facturas">Facturas emitidas y Facturas recibidas</a>; e <a href="#informes">Informes</a>: Mayor, Sumas y saldos, Balance, Pérdidas y ganancias y Amortizaciones.</dd>
+          <dt>Hacienda y cierre</dt>
+          <dd><a href="#modelos">Modelos AEAT</a> y <a href="#cierre">Cierre del ejercicio</a>: lo que tiene plazo y se presenta fuera.</dd>
+          <dt>Sistema</dt>
+          <dd>El <a href="#plan">Plan contable</a>, las <a href="#herramientas">Herramientas</a> y <strong>Acerca de</strong>, con la versión, la carpeta de tus datos y las licencias de los componentes de otros autores que lleva el programa.</dd>
+        </dl>
+        <p>Informes, Modelos AEAT, Cierre del ejercicio y Herramientas se despliegan: al elegirlos, sus pantallas salen debajo en la barra y, a la derecha, una tarjeta por pantalla con lo que hace y lo que sale en el periodo. Cada apartado enseña solo lo que usa tu empresa. Desde una pantalla, el enlace de arriba (<strong>← Modelos AEAT</strong>, por ejemplo) vuelve a su apartado.</p>
+        <h3>Las fechas que se ven</h3>
+        <p>El Diario, el Mayor y los libros de facturas tienen el mismo selector: <strong>Mes</strong>, <strong>Trimestre</strong> o <strong>Año</strong>, con las flechas para ir al anterior o al siguiente, y a la derecha <strong>Del</strong> y <strong>al</strong>, que también se escriben a mano. Lo que se ve es lo que se busca, lo que suma y lo que sale en el listado.</p>
+        <h3>Listados en PDF</h3>
+        <p><strong>Ver el listado</strong>, arriba a la derecha en el Diario, el Mayor, las facturas y los informes, saca en PDF lo que ves: las fechas, lo buscado y, en los informes, con las subcuentas o sin ellas. Se abre en el visor del programa, desde el que se guarda o se imprime.</p>
+        <h3>El teclado</h3>
+        <p>Casi todo se hace sin el ratón: <strong>Ctrl+G</strong> guarda, <strong>Esc</strong> vuelve atrás y cada botón tiene su tecla con <strong>Alt</strong>, la letra que se subraya al pulsarla (<strong>Alt+G</strong>, «Guardar y volver»; <strong>Alt+A</strong>, «Abrir»).</p>
+      </section>
+
+      <section id="entrada">
+        <h2>4. Nueva entrada</h2>
+        <p><strong>Nueva entrada</strong> abre el editor encima de la pantalla que estás viendo. Arriba eliges qué apuntas: <strong>factura emitida</strong>, <strong>factura recibida</strong>, <strong>cobro</strong>, <strong>pago</strong> u <strong>otro asiento</strong>. El tipo decide los datos que se piden, y los apuntes salen de ellos: siempre los ves, y siempre los puedes cambiar.</p>
+        <p>El editor tiene tres partes:</p>
+        <ul>
+          <li><strong>Datos</strong>, a la izquierda: el tipo, la fecha, el concepto y, debajo, los datos de ese tipo (el proveedor y el número de una factura, las facturas que salda un cobro…).</li>
+          <li><strong>Apuntes</strong>, debajo: el asiento, cada línea con su cuenta, el debe y el haber.</li>
+          <li><strong>Resumen</strong>, a la derecha y siempre a la vista: si cuadra (<strong>✓ Cuadra</strong>, <strong>⚠ No cuadra</strong>), el total del debe y del haber y lo que falta para cuadrar. Debajo, <strong>Guardar y volver</strong> y <strong>Guardar y otra</strong> (para apuntar muchas seguidas), y <strong>Para guardar falta</strong>, con lo que lo impide. Solo se guarda si cuadra.</li>
+        </ul>
+        <figure class="captura">
+          <img src="capturas-contabilidad/nueva-entrada.png" alt="Nueva entrada con una factura recibida: el proveedor, el número y las fechas arriba; en los apuntes, la base con su IVA y su retención, y a la derecha el total de la factura y «Cuadra»" width="1920" height="1140" loading="lazy">
+          <figcaption>Datos de ejemplo.</figcaption>
+        </figure>
+        <p>Para salir sin guardar, el enlace de arriba (<strong>← Diario</strong>, con el nombre de la pantalla de debajo) o Esc: si hay algo escrito, te pregunta.</p>
+
+        <h3>Una factura recibida</h3>
+        <ol>
+          <li><strong>El proveedor:</strong> búscalo por su nombre, su NIF o su número de cuenta. Si es nuevo, escríbelo y elígelo como nuevo: se abre una ventana pequeña con su cuenta, su NIF y su provincia. Si ya tiene facturas, salen las cuentas de la última, con su IVA y su retención y sin importes: la luz, a suministros con el 21 %; la gestoría, con el 15 % de retención.</li>
+          <li><strong>El número y la fecha</strong> de la factura y, si lo dice, el vencimiento, que se propone con el plazo de la última. La <strong>fecha de recepción</strong>, arriba, es la del asiento y la que decide el trimestre en que se deduce el IVA; sigue a la de la factura mientras no la cambies.</li>
+          <li><strong>Las bases</strong>, cada una en su cuenta de gasto con su IVA y su retención. La cuota, la retención y la línea del proveedor, con su candado, las pone el programa. A la derecha ves el <strong>Total de la factura</strong>, para compararlo con el del papel.</li>
+        </ol>
+        <p>Intro en los datos de la factura te lleva a lo siguiente que falta: una factura de un proveedor conocido se escribe con el proveedor, el número, la fecha y la base, cada uno con su Intro.</p>
+        <p>Si ya está pagada (un ticket, o una que apuntas después de pagarla), marca <strong>Ya está pagada</strong> y elige el día y la caja o el banco: al guardarla se apunta también su pago. Una factura guardada dice cómo está: «Pagada el 17/02/2026», «Pagada en parte… Quedan 71,00 €» o «Sin pagar», en ámbar si ha vencido.</p>
+        <p>No se guarda dos veces la misma factura: el mismo número del mismo proveedor, expedida el mismo año.</p>
+
+        <h3>Una factura emitida</h3>
+        <p>Igual, con su cliente. VeriFree Contabilidad no emite facturas, que se hacen en tu programa de facturación: aquí se contabilizan, con los datos que pide el libro registro. La fecha del asiento es la de la operación, que decide el trimestre del IVA; sigue a la de la factura mientras no la cambies. El NIF del cliente puede faltar (una factura simplificada a un particular no lo lleva). <strong>Ya está cobrada</strong> apunta también su cobro. Para traer muchas de golpe, ver <a href="#importar">Importar facturas emitidas</a>.</p>
+
+        <h3>El IVA y la retención, en la misma línea</h3>
+        <p>En las cuentas que llevan IVA (compras, servicios, inmovilizado, ventas) la línea tiene un desplegable: <strong>Sin IVA</strong>, 21 %, 10 % o 4 %. Con un tipo, el editor pone debajo la línea de la cuota y la mantiene al día al cambiar las bases. Si la factura redondea de otra manera, cambia la cuota a mano. Cada cuenta recuerda el tipo con que la usaste la última vez; la primera vez, «Sin IVA».</p>
+        <p>La retención, igual: los profesionales (623), 15 % o 7 %; los alquileres (621), 19 %. Y la que te practican a ti: tus clientes, si eres un profesional autónomo (en la 705), y tus inquilinos, si alquilas un local (en la 752).</p>
+        <p><strong>Facturas sin IVA porque lo declara quien compra:</strong> Google o Microsoft desde Irlanda, un proveedor de fuera de la Unión Europea, la obra de un subcontratista. Marca <strong>Sin IVA en la factura: el IVA lo declara usted</strong> y elige el tipo de cada compra: el editor pone el IVA soportado y el devengado, con la misma cuota. Las ventas sin IVA a clientes de otros países se reconocen solas por su NIF, y van a sus casillas del 303, el 349 y el 390.</p>
+
+        <h3>Un cobro o un pago</h3>
+        <p>Elige la caja o el banco, el cliente o el proveedor (o cualquier otra cuenta: una comisión, los seguros sociales) y marca las facturas que salda. El importe es lo que queda de ellas; cámbialo para un pago parcial, que salda primero las más antiguas.</p>
+        <ul>
+          <li><strong>Varias facturas de varios clientes o proveedores</strong> (una remesa de recibos, una transferencia a varios proveedores): sin elegir la cuenta, la lista tiene todo lo que queda por cobrar o por pagar, de todos. Marca las que van en ese movimiento y se apuntan en un solo asiento.</li>
+          <li><strong>Lo que hay que pagar a Hacienda:</strong> en un pago, junto a las facturas, salen el 303, el 111, el 115, el 130 y el 202 que tocan, con su importe. Al marcarlos, cada uno va a su cuenta.</li>
+          <li><strong>Un anticipo</strong> antes de la factura queda a cuenta, y salda la factura cuando la apuntas.</li>
+          <li>Una deuda con el personal, Hacienda o la Seguridad Social (la nómina, la 4750, la 4751, la 476): al elegirla, el importe es lo que se debe.</li>
+        </ul>
+        <p>Lo pendiente de cada factura sale de la cuenta del cliente o del proveedor: un cobro escrito como asiento (banco contra cliente) salda sus facturas igual, empezando por las más antiguas.</p>
+
+        <h3>Otro asiento</h3>
+        <p>Para todo lo demás: una nómina, la cuota de un préstamo, un traspaso entre cuentas. Si escribes una factura o un cobro como asiento, al cuadrar el programa lo reconoce y lo pasa a su tipo sin perder lo escrito, para que esté en su libro y su IVA cuente en el 303; una nota gris dice qué ha reconocido. Si no lo es, vuelve a <strong>Otro asiento</strong> en el desplegable.</p>
+
+        <h3>Escribir deprisa</h3>
+        <ul>
+          <li><strong>Las fechas:</strong> «15» es el 15 de este mes, «15/3» de este año y «15/3/25» de 2025. Si estás apuntando un año pasado, «15/3» es de ese año.</li>
+          <li><strong>Las cuentas,</strong> por número o por nombre, en la lista que sale debajo: «572.1» es la 57200001, «43» enseña todos los clientes. Lo que no existe se crea con <strong>+ Nueva cuenta…</strong>, al pie de la lista, con un nombre a tu gusto («Banco Santander»). La cuenta nueva se crea al guardar el asiento.</li>
+          <li><strong>El importe que cuadra:</strong> al elegir la cuenta de una línea, se propone el importe que cuadra el asiento; Intro lo acepta y pasa a la siguiente. Si el asiento deja de cuadrar, borra el importe e Intro lo vuelve a proponer.</li>
+          <li><strong>Los importes</strong> se escriben como quieras: «1.234,56», «1234,56» o «1234.56» con el punto del teclado numérico.</li>
+          <li><strong>El concepto</strong> de una factura, un cobro o un pago se escribe solo («Factura FE-12 · Endesa»). Para escribirlo tú, cambia el interruptor de <strong>Automático</strong> a <strong>A mano</strong>.</li>
+        </ul>
+
+        <h3>Duplicar uno anterior</h3>
+        <p>Para repetir lo de otro mes (la nómina, el préstamo, la factura de siempre), <strong>Duplicar uno anterior…</strong>, encima de los datos, abre los asientos guardados con dos buscadores: a la izquierda, por las cuentas que lleva («640 476», las nóminas); a la derecha, por palabras o importes. Escribe «nómina» e Intro, y tienes la última nómina, sin fecha, para que pongas la de hoy. Si dejas los mismos importes, una nota te lo recuerda. Los asientos del cierre, el cierre del IVA y las rectificativas no se duplican.</p>
+
+        <h3>Leer una factura con tu inteligencia artificial</h3>
+        <p>Si has conectado tu inteligencia artificial en <a href="#ia">Herramientas</a>, <strong>Leer documento…</strong> lee una factura recibida en PDF o en foto y la deja escrita en Nueva entrada: el proveedor, el número, las fechas, las bases con su IVA y la retención. La inteligencia artificial solo lee; el asiento lo hace el programa, como si lo hubieras escrito tú. En el Resumen, <strong>Ver el documento</strong> lo abre al lado para comprobarlo, y si el total del documento no coincide con el de la factura, lo dice con las dos cifras. El documento no se guarda en el programa.</p>
+      </section>
+
+      <section id="facturas">
+        <h2>5. Facturas emitidas y recibidas</h2>
+        <p>Son los libros registro de facturas emitidas y de recibidas, cada uno con su entrada en la barra. Una línea por cada tipo de IVA de cada factura, con su fecha y su número, el cliente o el proveedor con su NIF, la base, el tipo, la cuota y el total. Las recibidas van por orden de recepción, con su número de recepción en el año: es el que escribes en el papel para encontrarla.</p>
+        <p>Arriba, el <strong>IVA repercutido del periodo</strong> o el <strong>IVA soportado del periodo</strong>: la base y la cuota de cada tipo, lo que llevas a la declaración. Debajo, el buscador (por número, cliente o proveedor, NIF o importe) y las fechas (al entrar, el trimestre de hoy).</p>
+        <p><strong>Todas</strong>, <strong>Por cobrar</strong> (o <strong>Por pagar</strong>) y <strong>Vencidas</strong>: las dos últimas enseñan lo que queda de todos los años, una línea por factura con lo que queda, porque una factura de diciembre sin cobrar sigue pendiente en enero. Escribe un cliente con «Por cobrar» y sabrás lo que te debe.</p>
+        <p>La columna <strong>Estado</strong> dice cómo está cada una: «Cobrada» o «Pagada», «Saldada» (con un abono o una compensación), «Sustituida», «Vencida» o «Devuelto», en ámbar las que hay que mirar. Al pasar el ratón, cuándo y cómo.</p>
+        <figure class="captura">
+          <img src="capturas-contabilidad/facturas-recibidas.png" alt="Libro de facturas recibidas del trimestre, con el IVA soportado por tipos arriba y el estado de cada factura" width="1920" height="1140" loading="lazy">
+          <figcaption>Datos de ejemplo.</figcaption>
+        </figure>
+        <p>Con una factura elegida (al pie de la tabla y en el menú del botón derecho):</p>
+        <dl>
+          <dt>Abrir</dt>
+          <dd>La factura en el editor, con sus datos y su asiento. También con doble clic.</dd>
+          <dt>Duplicar</dt>
+          <dd>Otra al mismo cliente o del mismo proveedor, sin número ni fecha.</dd>
+          <dt>Rectificar…</dt>
+          <dd>Su factura rectificativa, enlazada a ella (más abajo).</dd>
+          <dt>Devuelto…</dt>
+          <dd>El recibo o el pago que devuelve el banco (más abajo).</dd>
+        </dl>
+        <p>Aquí no se apunta una factura nueva ni su cobro: eso es en <a href="#entrada">Nueva entrada</a>.</p>
+        <h3>Facturas rectificativas</h3>
+        <p><strong>Rectificar…</strong> pregunta cómo viene la rectificativa y abre una factura nueva del mismo cliente o proveedor, enlazada a la que rectifica:</p>
+        <ul>
+          <li><strong>Por diferencias:</strong> salen las cuentas de la original sin importes, y escribes lo que cambia; lo que baja, al lado contrario.</li>
+          <li><strong>Por sustitución:</strong> salen sus apuntes, para dejarlos como vienen en la nueva. Al guardarla, el asiento lleva también la original al revés, así que queda la diferencia, que es lo que cuenta en el IVA. En el libro, la sustituida sale en negativo y detrás la rectificativa.</li>
+        </ul>
+        <p>Una rectificativa recibida corrige el IVA en el trimestre en que la recibes, sin tocar la original. Las rectificativas van aparte en el 303 y el 390, en sus casillas.</p>
+        <h3>Recibos devueltos</h3>
+        <p>Cuando el banco devuelve un recibo cobrado (o un pago hecho), elige la factura y pulsa <strong>Devuelto…</strong>: se abre el editor con la devolución por el importe del último cobro y desde su banco. Si el banco te cobra una comisión, añádela en otra línea. La factura vuelve a «Por cobrar», con «Devuelto» en ámbar, y el siguiente cobro la salda como cualquier otro.</p>
+      </section>
+
+      <section id="diario">
+        <h2>6. Diario y Mayor</h2>
+        <p>El <strong>Diario</strong> tiene los asientos de las fechas que ves, por orden de fecha, con su número, su concepto, las cuentas que mueven, el importe y el tipo. Al entrar, el último año con asientos, entero. Tiene dos buscadores que filtran a la vez:</p>
+        <ul>
+          <li><strong>Cuentas:</strong> las que tiene que llevar el asiento, por su número («640 476», las nóminas; «572.1», una subcuenta entera).</li>
+          <li><strong>Buscar:</strong> palabras del concepto, el nombre de una cuenta, el NIF de un cliente o un proveedor, un importe («2.345,56») o el número del asiento.</li>
+        </ul>
+        <figure class="captura">
+          <img src="capturas-contabilidad/diario.png" alt="Diario del año con los dos buscadores, el selector de fechas y cada asiento con sus cuentas, su importe y su tipo" width="1920" height="1140" loading="lazy">
+          <figcaption>Datos de ejemplo.</figcaption>
+        </figure>
+        <p>Si en las fechas que ves no hay nada y en otras sí, <strong>Buscar en todas las fechas</strong> te lo enseña. Con un asiento elegido: <strong>Abrir</strong> (también con doble clic o Intro), <strong>Duplicar</strong> y <strong>Borrar…</strong>. Cada asiento se abre con su tipo y sus datos: una factura, con los suyos; un cobro, con las facturas que salda.</p>
+        <p class="aviso">Si borras una factura que ya tiene cobros o pagos, los cobros no se borran, porque el dinero sí se movió: lo que saldaban pasa a las facturas más antiguas del cliente o del proveedor, o queda a cuenta. Te lo dice antes de borrar.</p>
+        <h3>Mayor</h3>
+        <p>En Informes. Los apuntes de una subcuenta en las fechas que ves, con el saldo con que empiezan y el saldo después de cada apunte; al pie, lo que suman y el saldo final («444,00 deudor»). Escribe la subcuenta arriba, como en un apunte. Por meses, sirve para cuadrar el banco con su extracto. <strong>Abrir el asiento</strong> lo abre ahí mismo y, al cerrarlo, vuelves al Mayor.</p>
+      </section>
+
+      <section id="plan">
+        <h2>7. Plan contable</h2>
+        <p>Las subcuentas de tu empresa, agrupadas por la cuenta del plan de la que cuelgan, con cuántos apuntes tiene cada una. Se buscan por código, nombre o NIF. Las subcuentas se crean solas al escribir los asientos, así que aquí casi solo se consultan y se corrigen:</p>
+        <ul>
+          <li><strong>Ver el mayor</strong> (también con doble clic) y <strong>Cambiar…</strong>, para el nombre y, de un cliente o un proveedor, su NIF y su provincia, que piden el 347, el 190 y el 180.</li>
+          <li><strong>Nueva subcuenta</strong>, arriba a la derecha, y <strong>Borrar…</strong>, solo de las que no tienen apuntes.</li>
+        </ul>
+        <p>Las subcuentas tienen 8 cifras, y se escriben con un punto para no contar ceros: «572.1» es la 57200001, «430.12» la 43000012.</p>
+        <p><strong>Si eres autónomo</strong>, cada gasto o ingreso tiene su <strong>concepto en la renta</strong>, el que usan el 130 y tus libros de ingresos y gastos. De entrada, el de su cuenta del plan (compras, suministros, ventas…). Cámbialo en la subcuenta cuando haga falta: por ejemplo, tu cuota de autónomo es «Seguridad Social del titular».</p>
+      </section>
+
+      <section id="informes">
+        <h2>8. Informes</h2>
+        <dl>
+          <dt>Sumas y saldos</dt>
+          <dd>El balance de comprobación desde el 1 de enero hasta el final del trimestre que elijas, o el año entero: cada grupo con sus subgrupos y sus cuentas y, con <strong>Con las subcuentas</strong>, cada subcuenta. Al pie, si cuadran el debe y el haber.</dd>
+          <dt>Balance y Pérdidas y ganancias</dt>
+          <dd>Los modelos de las pymes, con sus letras y sus números, en cualquier fecha y al lado del año anterior en la misma fecha. Con <strong>Con las cuentas</strong>, debajo de cada partida sus subcuentas. Al pie del balance, si cuadra; en pérdidas y ganancias, el resultado dicho con palabras («Beneficio de 26.968,53 €»).</dd>
+          <dt>Amortizaciones</dt>
+          <dd>El libro de los bienes que se amortizan, para quien quiera llevarlo: no es obligatorio, basta con que la amortización esté apuntada.</dd>
+        </dl>
+        <figure class="captura">
+          <img src="capturas-contabilidad/balance.png" alt="Balance de pymes a 31 de diciembre, al lado del año anterior, con el activo y el patrimonio neto y el pasivo cuadrados al pie" width="1920" height="1140" loading="lazy">
+          <figcaption>Datos de ejemplo.</figcaption>
+        </figure>
+        <h3>El libro de amortizaciones</h3>
+        <p><strong>Nuevo bien</strong> pide la factura de compra, si está entre las recibidas (y de ella salen la cuenta, la fecha y el coste), qué es, la cuenta, desde cuándo funciona, el coste y el porcentaje al año. Al elegir la cuenta te dice el máximo de la tabla de Hacienda y lo propone. Un bien que viene de antes puede traer lo ya amortizado hasta el 31 de diciembre de un año. Cuando deja de estar (vendido, roto), se da de baja en su ventana, con la fecha y el motivo; el asiento de la baja se escribe a mano.</p>
+        <p>Se calcula en línea recta, por los días que ha funcionado cada año. Debajo de la tabla, la amortización del año y si está apuntada; si no, <strong>Apuntar la amortización de 2026</strong> abre el editor con el asiento escrito el 31 de diciembre, para revisarlo y guardarlo. Si los bienes de una subcuenta no suman lo que tiene, lo avisa en ámbar.</p>
+      </section>
+
+      <section id="modelos">
+        <h2>9. Modelos AEAT</h2>
+        <p>Cada modelo da sus casillas con el número delante, tal como salen de tu contabilidad, para copiarlas en la sede de la AEAT. El programa no presenta nada, y lo que no sale de los libros (las deducciones, los ajustes, la prorrata, las importaciones) se completa en la sede.</p>
+        <p>La portada enseña solo los modelos que usa tu empresa, cada uno con el periodo que toca, el resultado y el plazo, en tres grupos: <strong>Toca presentar ahora</strong>, <strong>Cada trimestre</strong> y <strong>Cada año</strong>. El 111 aparece al apuntar la primera nómina o el primer profesional con retención; el 349, la primera compra o venta sin IVA a una empresa de la Unión Europea. <strong>Ver todos los modelos</strong> enseña también los demás.</p>
+        <dl>
+          <dt>303 · IVA</dt>
+          <dd>El IVA devengado y el deducible del trimestre, por tipos, y el resultado. Lo único que se escribe es la casilla 110, lo que queda por compensar de trimestres anteriores, que se propone con lo que dice la contabilidad. Avisa si hay asientos con IVA que no están en los libros de facturas: con <strong>Abrir</strong> los pasas a factura.</dd>
+          <dt>111 y 115 · Retenciones</dt>
+          <dd>Lo retenido en el trimestre a profesionales y trabajadores (111) y en los alquileres (115). Van por la fecha del pago, como pide la ley: una factura de marzo pagada en abril va al segundo trimestre. El número de trabajadores del 111 se escribe, porque la contabilidad no lo sabe.</dd>
+          <dt>130 · Pago fraccionado (autónomos)</dt>
+          <dd>Los ingresos y los gastos desde el 1 de enero, el 20 % del rendimiento y lo de los trimestres anteriores. Eliges la modalidad (simplificada, la de casi todos, o normal) y, si te corresponde, la minoración por lo que ganaste el año anterior; se recuerdan para todo el año.</dd>
+          <dt>202 · Pago fraccionado (sociedades)</dt>
+          <dd>El 18 % de la cuota del último Impuesto sobre Sociedades presentado, en abril, octubre y diciembre. Si ese impuesto se hizo con otro programa, escribes su cuota tal como la presentaste.</dd>
+          <dt>349 · Operaciones con la UE</dt>
+          <dd>Las compras sin IVA a empresas de la Unión Europea y las ventas sin IVA a ellas, una línea por empresa y clave. Las rectificativas de otros trimestres van aparte, como pide la sede.</dd>
+          <dt>390 · Resumen del IVA</dt>
+          <dd>El resumen del año, de los mismos asientos que los 303, con lo compensado y los resultados de cada trimestre. Avisa si falta el cierre del IVA de algún trimestre.</dd>
+          <dt>190 y 180 · Retenciones del año</dt>
+          <dd>Los resúmenes anuales del 111 y el 115, un perceptor por línea con su NIF, su provincia, lo pagado y lo retenido. De las nóminas, solo lo que suman: cada trabajador va con sus datos personales, que no están en la contabilidad.</dd>
+          <dt>347 · Operaciones con terceros</dt>
+          <dd>Los clientes y los proveedores con los que has operado por más de 3.005,06 € en el año, con lo de cada trimestre. Avisa en ámbar a quién le falta el NIF o la provincia: se ponen en el Plan contable.</dd>
+          <dt>200 · Sociedades</dt>
+          <dd>Lo que la declaración toma de la contabilidad, para llevarlo a Sociedades WEB, donde se hace. <strong>Guardar para Sociedades WEB…</strong> guarda el balance y la cuenta de pérdidas y ganancias en el archivo con que Sociedades WEB rellena esas páginas. Allí sale la cuota líquida: escríbela aquí, y <strong>Apuntar el impuesto</strong> abre el editor con el asiento del impuesto escrito el 31 de diciembre.</dd>
+          <dt>100 · Renta (autónomos)</dt>
+          <dd>Las casillas de los rendimientos de tu actividad en estimación directa, con el rendimiento neto, tus retenciones y tus pagos fraccionados. <strong>Guardar para Renta Web…</strong> guarda tus libros de ingresos y gastos del año en el Excel de la AEAT, que importan Renta Web y el 130 de la sede. Antes, elige tu actividad en <strong>Datos de la empresa…</strong>.</dd>
+        </dl>
+        <figure class="captura">
+          <img src="capturas-contabilidad/modelo-303.png" alt="Modelo 303 del tercer trimestre: el IVA devengado y el deducible con el número de cada casilla, el resultado a ingresar y el cierre del IVA apuntado" width="1920" height="1140" loading="lazy">
+          <figcaption>Datos de ejemplo.</figcaption>
+        </figure>
+        <p>Los modelos cambian de un año a otro: cada uno sabe con qué año se comprobó y, si miras un periodo posterior, lo dice en ámbar para que lo compruebes en la sede.</p>
+        <h3>El cierre del IVA del trimestre</h3>
+        <p>Al terminar cada trimestre, las cuotas del IVA soportado y repercutido se cancelan y la diferencia pasa a Hacienda (lo que se debe) o a la cuenta de lo que queda a compensar. Debajo del resultado del 303 ves si está apuntado; si no, <strong>Apuntar el cierre del IVA</strong> abre el editor con el asiento escrito, para revisarlo y guardarlo. Si después cambias el IVA de ese trimestre, el editor te avisa en el momento y el 303 dice que lo apuntado ya no coincide.</p>
+        <h3>Pagar un modelo</h3>
+        <p>El pago se apunta en <a href="#entrada">Nueva entrada</a>, como todo lo nuevo: elige <strong>Pago</strong> y, sin elegir la cuenta, salen los modelos que hay que pagar, con su importe («Hacienda · Modelo 303 del 3T 2026»). Márcalos y guarda. Un modelo deja de salir cuando está pagado.</p>
+      </section>
+
+      <section id="cierre">
+        <h2>10. Cierre del ejercicio</h2>
+        <p>La portada tiene los pasos de cada año en el orden en que se hacen: cerrar el año, legalizar los libros y, en una sociedad, depositar las cuentas, cada uno con cómo está y su plazo.</p>
+        <h3>Cierre del año</h3>
+        <p>Antes de cerrar, la pantalla dice lo que conviene mirar, en ámbar y sin impedir nada: el resultado del año, si falta el cierre del IVA de algún trimestre, la amortización y, en una sociedad con beneficio, el impuesto. Debajo, los tres asientos que se escribirán, con sus importes: el 31 de diciembre, la <strong>regularización</strong> (los gastos y los ingresos, a la 129) y el <strong>cierre</strong>; y el 1 de enero siguiente, la <strong>apertura</strong>.</p>
+        <p><strong>Cerrar 2025…</strong> los escribe y numera de nuevo los asientos del año por fecha, para que el programa y el Diario que legalizas lleven los mismos números. Se cierra por orden: el año tiene que haber terminado y los anteriores, estar cerrados. No hace falta crear el año siguiente: lo usas desde el primer día.</p>
+        <p>Un año cerrado no se cambia: sus asientos se abren solo para verlos. Si aparece algo antes de legalizar el Diario, <strong>Reabrir 2025…</strong> (solo el último cerrado) borra los tres asientos y lo deja como estaba, para corregirlo y cerrarlo otra vez.</p>
+        <h3>Libros para legalizar</h3>
+        <p>El Diario y el libro de Inventarios y Cuentas anuales del año cerrado, en PDF, para cargarlos en Legalia 2, el programa de los Registradores, que los presenta en el Registro Mercantil. Cada uno con <strong>Ver</strong> y <strong>Guardar…</strong>. A la derecha, lo que te pide Legalia 2 y el plazo: hasta el 30 de abril del año siguiente. La memoria la escribe la empresa.</p>
+        <h3>Depósito de cuentas (sociedades)</h3>
+        <p><strong>Guardar para el D2…</strong> guarda el balance y la cuenta de pérdidas y ganancias del año cerrado en el archivo que importa el D2, el programa de los Registradores para el depósito. En el D2 se completa lo demás (los administradores, la aplicación del resultado, la memoria…) y desde allí se presenta, en el mes siguiente a la aprobación de las cuentas por la junta.</p>
+      </section>
+
+      <section id="herramientas">
+        <h2>11. Herramientas</h2>
+        <h3 id="importar">Importar facturas emitidas</h3>
+        <p>Trae de golpe las facturas emitidas desde el libro registro de facturas expedidas en el formato de la AEAT, el Excel que exportan los programas de facturación. Sirve para ponerte al día o para empezar con un año ya facturado.</p>
+        <ol>
+          <li>La primera vez, elige en <strong>Las ventas van a</strong> la cuenta de tus ventas (de la 700 a la 705). Se recuerda.</li>
+          <li><strong>Elegir el libro…</strong> enseña, antes de importar, qué pasará con cada factura: las que se importan, las que ya están y las que no se importan, con el porqué. Una factura con alguna fila que no se entiende se queda fuera entera, para que la corrijas en el libro y lo vuelvas a importar.</li>
+          <li><strong>Importar N facturas</strong> crea un asiento por factura, con el cliente (que se busca por su NIF o se crea), las ventas por tipo de IVA, la cuota y la retención, y te lleva al Diario. Cada factura queda en el libro de emitidas, y no se importa dos veces.</li>
+        </ol>
+        <h3>Extracto del banco</h3>
+        <p>Apunta los movimientos del banco desde el archivo en Norma 43 que da la web de cualquier banco español. <strong>Elegir el extracto…</strong> y, la primera vez, a qué cuenta de bancos va esa cuenta del banco, que se recuerda. Arriba, el saldo según el banco, el de tu contabilidad y si cuadran.</p>
+        <p>Cada movimiento sale con la cuenta que se propone y por qué:</p>
+        <ul>
+          <li><strong>Ya está:</strong> hay un apunte del mismo importe en el banco a cuatro días como mucho. Así puedes cargar otra vez el mismo extracto, o uno que se solapa, sin repetir nada.</li>
+          <li><strong>El cliente o el proveedor</strong> de una factura pendiente de ese importe, o el que nombra el banco.</li>
+          <li><strong>Como la última vez:</strong> la cuenta de un movimiento parecido que ya apuntaste. El programa aprende solo.</li>
+          <li><strong>Falta la cuenta</strong>, en ámbar: escríbela como en un apunte.</li>
+        </ul>
+        <p><strong>Apuntar N movimientos</strong> crea un asiento por cada movimiento marcado; un cobro o un pago salda sus facturas. Lo que necesita más de dos apuntes (una nómina, la cuota de un préstamo) se escribe en Nueva entrada, y en el extracto sale después como «Ya está».</p>
+        <h3 id="ia">Inteligencia artificial</h3>
+        <p>VeriFree Contabilidad no lleva inteligencia artificial: se conecta con la tuya, con tu cuenta, para <a href="#entrada">leer facturas</a>. Elige el proveedor (Claude, ChatGPT, Gemini, OpenRouter o «Local u otro», para una que tengas en tu equipo), escribe tu clave (<strong>Conseguir una clave</strong> te lleva a la página donde se crea) y el modelo, y pulsa <strong>Guardar y probar</strong>. La conexión vale para todas tus empresas y la clave se guarda cifrada con tu usuario de Windows. <strong>Quitar la conexión…</strong> la borra.</p>
+        <p>El programa solo habla con ese proveedor cuando pruebas la conexión o le pides leer un documento. El documento sale de tu equipo hacia él, que lo trata según sus condiciones: comprueba en tu cuenta que no lo usa para entrenar, o usa una inteligencia artificial de tu propio equipo.</p>
+      </section>
+
+      <section id="copias">
+        <h2>12. Copias de seguridad</h2>
+        <p>Tus datos están solo en tu ordenador, y conservarlos es cosa de la empresa: los libros se guardan seis años. Las copias se hacen a mano, en <strong>Herramientas › Copias de seguridad</strong>:</p>
+        <ul>
+          <li><strong>Hacer una copia…</strong> guarda todas tus empresas en un ZIP donde elijas: un disco externo, una memoria USB o tu nube. No hace falta cerrar el programa. Si pasa un mes sin hacerla, una banda arriba te lo recuerda.</li>
+          <li><strong>Elegir la copia…</strong> enseña cada empresa de la copia y qué le pasaría: si no está en este equipo, se añade; si la copia es más reciente, se sustituye; si aquí hay cambios posteriores, se perderían, y sale sin marcar y en ámbar. <strong>Restaurar las marcadas…</strong> pone cada una entera, y las demás no se tocan. Antes guarda lo que había, por si acaso.</li>
+        </ul>
+        <p>Para pasar a un equipo nuevo: haz una copia, instala VeriFree Contabilidad en el equipo nuevo y, al abrirlo, pulsa <strong>Restaurar una copia…</strong> en lugar de crear la empresa. La conexión con tu inteligencia artificial no va en la copia: se vuelve a poner en Herramientas.</p>
+        <h3>Tus datos son tuyos</h3>
+        <p>Cada empresa es un archivo, <span class="ruta">contabilidad.db</span>, dentro de su carpeta, en SQLite, un formato abierto que lee cualquier programa para SQLite. Los libros salen en PDF, y la copia de seguridad es un ZIP normal.</p>
+        <ul>
+          <li><strong>Copias fuera del equipo:</strong> una copia en el mismo ordenador no te protege de un robo, una avería o un virus. Guárdala en una memoria USB o un disco que desconectes después, o en OneDrive, Google Drive, Dropbox o iCloud.</li>
+          <li><strong>Con frecuencia:</strong> después de apuntar un trimestre, antes de cerrar el año y siempre antes de cambiar de equipo.</li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer class="pie">
+  <div class="marco">
+    <div class="pie-rejilla">
+      <div class="pie-col">
+        <div class="marca">
+          <img src="icono.svg" alt="Logotipo VeriFree" width="28" height="28">
+          VeriFree
+        </div>
+        <p>Programas para Windows, con tus datos en tu ordenador: Contabilidad, gratis, y Facturación, adaptado al Reglamento VERI*FACTU.</p>
+      </div>
+
+      <div class="pie-col">
+        <h5>VeriFree Contabilidad</h5>
+        <ul class="pie-enlaces">
+          <li><a href="contabilidad.html">Qué hace</a></li>
+          <li><a href="manual-contabilidad.html">Manual de uso</a></li>
+          <li><a href="descargar.html#contabilidad">Descargar</a></li>
+        </ul>
+        <h5>VeriFree Facturación</h5>
+        <ul class="pie-enlaces">
+          <li><a href="facturacion.html">Qué hace</a></li>
+          <li><a href="precios.html">Precios</a></li>
+          <li><a href="garantia.html">Garantía legal</a></li>
+          <li><a href="manual.html">Manual de uso</a></li>
+          <li><a href="descargar.html#facturacion">Descargar</a></li>
+        </ul>
+        <h5>Ayuda</h5>
+        <ul class="pie-enlaces">
+          <li><a href="preguntas.html">Preguntas</a></li>
+          <li><a href="guias.html">Guías de VERI*FACTU</a></li>
+        </ul>
+      </div>
+
+      <div class="pie-col">
+        <h5>Sede y titularidad legal</h5>
+        <ul class="pie-contacto">
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M3 7v14M21 7v14M6 11h4M6 15h4M14 11h4M14 15h4M9 21V3h6v18"/></svg>
+            <span><strong>VeriFree, S.L.</strong></span>
+          </li>
+          <li class="pie-cif">
+            <span></span>
+            <span>NIF B05821780 · Inscrita en el Registro Mercantil de Alicante, hoja A-208993, inscripción 1.ª</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>C/ Reyes Católicos, 24, 1º Izq. · 03003 Alicante</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.630-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Tel. <a href="tel:+34965134033">965 13 40 33</a> · <a href="tel:+34682282225">682 28 22 25</a></span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:contacto@verifree.es">contacto@verifree.es</a>
+          </li>
+          <li class="pie-cif">
+            <span></span>
+            <span><a href="nosotros.html">Quiénes somos</a> · <a href="contacto.html">Contacto</a></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pie-legal">
+      <span>© 2026 VeriFree, S.L. Todos los derechos reservados. Información general en cumplimiento del art. 10 de la Ley 34/2002 (LSSI-CE).</span>
+      <span>Web 100% privada: sin cookies y sin rastreo. <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="condiciones.html">Condiciones de compra</a></span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="verifree.js" defer></script>
+</body>
+</html>
