@@ -3353,3 +3353,8 @@ p.aviso {
 @media (max-width: 900px) {
   .planes-tres { grid-template-columns: minmax(0, 1fr); }
 }.plan-contabilidad .plan-beneficios a { color: var(--blanco); }
+/* Descargar: el enlace bajo los botones de una tarjeta, y el botón dentro del texto */
+.plan-enlace { flex-basis: 100%; margin-top: 0.15rem; color: var(--tinta-2); font-size: 0.9375rem; text-align: center; }
+.texto .texto-boton { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; margin-block: 1.25rem; }
+.texto .texto-boton .btn { color: var(--negro); text-decoration: none; }
+.texto .texto-boton span { color: var(--tinta-3); font-size: 0.9375rem; }.planes .plan > .acciones { align-self: start; }

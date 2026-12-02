@@ -85,7 +85,7 @@
 
   <section class="seccion">
     <div class="marco">
-      <div class="planes planes-tres">
+      <div class="planes">
         <article class="plan plan-contabilidad" id="contabilidad">
           <div class="plan-lema">La contabilidad · Hoy, gratis y sin servicio</div>
           <div class="plan-cabecera">
@@ -104,24 +104,6 @@
           </div>
         </article>
 
-        <article class="plan plan-libre" id="probar">
-          <div class="plan-lema">La demostración de Facturación</div>
-          <div class="plan-cabecera">
-            <h3>Quiero probar la facturación</h3>
-            <p>VeriFree Facturación con una empresa ficticia, para ver cómo funciona antes de comprar.</p>
-          </div>
-          <div class="plan-cifra">Gratis <span class="plan-periodo">sin límite de tiempo</span></div>
-          <div class="plan-iva">ZIP para Windows, 66 MB · No se instala · <a href="#demostracion">Cómo abrirla</a></div>
-          <ul class="plan-beneficios">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Haz facturas, rectifícalas, anúlalas y mira su PDF.</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Presupuestos, recurrentes, remesas SEPA y el libro registro en Excel.</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>No envía nada a la AEAT: lo que sale va marcado como demostración y no tiene validez.</span></li>
-          </ul>
-          <div class="acciones">
-            <a class="btn btn-primario" href="https://github.com/verifree/verifree-web/releases/download/demostracion/VeriFree-Demostracion.zip" download>Descargar la demostración</a>
-          </div>
-        </article>
-
         <article class="plan plan-destacado" id="facturacion">
           <div class="plan-lema">La facturación · Un pago al año, sin cuotas mensuales</div>
           <div class="plan-cabecera">
@@ -133,11 +115,13 @@
           <ul class="plan-beneficios">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Cada factura va a la AEAT al emitirla.</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Sin licencia se abre y puedes prepararlo todo; la licencia te llega por correo al comprarla.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Antes de comprar, pruébalo con la <a href="#probar">demostración</a>: una empresa ficticia, sin instalar nada.</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>Sin licencia no emite facturas.</span></li>
           </ul>
           <div class="acciones">
             <a class="btn btn-primario" href="https://github.com/verifree/verifree-facturacion/releases/latest/download/VeriFreeFacturacion-instalador.exe" download>Descargar Facturación</a>
-            <a class="btn btn-secundario" href="precios.html#planes">Comprar licencia</a>
+            <a class="btn btn-secundario" href="https://github.com/verifree/verifree-web/releases/download/demostracion/VeriFree-Demostracion.zip" download>Probar la demostración</a>
+            <a class="plan-enlace" href="precios.html#planes">Comprar licencia</a>
           </div>
         </article>
       </div>
@@ -156,7 +140,9 @@
         </ol>
         <p>Tus datos se guardan aparte del programa: al actualizarlo o desinstalarlo no se tocan. Cómo crear tu empresa y todo lo demás, en el <a href="manual-contabilidad.html">manual</a>.</p>
 
-        <h2 id="demostracion">La demostración de Facturación</h2>
+        <h2 id="probar">La demostración de Facturación</h2>
+        <p>VeriFree Facturación con una empresa ficticia, para probarlo antes de comprar, sin instalar nada y sin límite de tiempo: haz facturas, rectifícalas, anúlalas y mira su PDF, y prueba los presupuestos, las recurrentes, las remesas SEPA y el libro registro en Excel. No envía nada a la AEAT: lo que sale va marcado como demostración y no tiene validez.</p>
+        <p class="texto-boton"><a class="btn btn-primario" href="https://github.com/verifree/verifree-web/releases/download/demostracion/VeriFree-Demostracion.zip" download>Descargar la demostración</a> <span>ZIP para Windows, 66 MB</span></p>
         <h3>Cómo abrirla</h3>
         <ol>
           <li>Descomprime el ZIP: botón derecho sobre él y <strong>Extraer todo…</strong>. Sin descomprimirlo no funciona.</li>
