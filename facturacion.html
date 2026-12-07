@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>VeriFree Facturación · Programa de facturación VERI*FACTU para Windows</title>
-<meta name="description" content="Programa de facturación para Windows que envía cada factura a la AEAT (VERI*FACTU) y la prepara como factura electrónica firmada. Presupuestos, recurrentes, remesas SEPA y libro registro en Excel. 79 € + IVA al año.">
-<meta property="og:title" content="VeriFree Facturación · Programa de facturación VERI*FACTU para Windows">
-<meta property="og:description" content="Programa de facturación para Windows que envía cada factura a la AEAT (VERI*FACTU) y la prepara como factura electrónica firmada. Presupuestos, recurrentes, remesas SEPA y libro registro en Excel. 79 € + IVA al año.">
+<title>Facturación VERI*FACTU para Windows · VeriFree</title>
+<meta name="description" content="Programa de facturación para Windows que envía cada factura a la AEAT (VERI*FACTU) y la prepara como factura electrónica firmada. Presupuestos, recurrentes y remesas SEPA, y cada factura en tus libros. 79 € + IVA al año; lo demás de VeriFree, gratis.">
+<meta property="og:title" content="Facturación VERI*FACTU para Windows · VeriFree">
+<meta property="og:description" content="Programa de facturación para Windows que envía cada factura a la AEAT (VERI*FACTU) y la prepara como factura electrónica firmada. Presupuestos, recurrentes y remesas SEPA, y cada factura en tus libros. 79 € + IVA al año; lo demás de VeriFree, gratis.">
 <meta property="og:image" content="https://verifree.es/icono.png">
 <meta property="og:url" content="https://verifree.es/facturacion.html">
 <link rel="canonical" href="https://verifree.es/facturacion.html">
@@ -22,14 +22,14 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "VeriFree Facturación",
+  "name": "VeriFree",
   "url": "https://verifree.es/facturacion.html",
   "description": "Programa de facturación para Windows que envía cada factura a la AEAT (VERI*FACTU) y la prepara también como factura electrónica firmada. Los datos se quedan en el ordenador.",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Windows 10 y 11, de 64 bits",
   "inLanguage": "es",
-  "isAccessibleForFree": false,
-  "screenshot": "https://verifree.es/capturas/facturas.png",
+  "isAccessibleForFree": true,
+  "screenshot": "https://verifree.es/capturas/verifree-ventas.png",
   "featureList": [
     "Envío de cada factura a la AEAT al emitirla (VERI*FACTU)",
     "Factura electrónica firmada en UBL y PDF firmado",
@@ -41,7 +41,7 @@
   ],
   "offers": {
     "@type": "Offer",
-    "name": "Licencia Oficial anual: soporte, actualizaciones y VeriFree, S.L. como productor responsable ante Hacienda",
+    "name": "Licencia Oficial anual para emitir facturas: servicio, actualizaciones y VeriFree, S.L. como productor responsable ante Hacienda",
     "url": "https://verifree.es/precios.html",
     "priceSpecification": {
       "@type": "UnitPriceSpecification",
@@ -72,22 +72,13 @@
     </a>
     <nav class="menu" id="menu-principal" aria-label="Navegación principal">
       <div class="menu-grupo">
-        <a href="contabilidad.html">Contabilidad</a>
-        <button type="button" class="menu-boton" aria-expanded="false" aria-controls="submenu-contabilidad" aria-label="Más de Contabilidad"></button>
-        <div class="submenu" id="submenu-contabilidad">
-          <a href="contabilidad.html">Qué hace</a>
-          <a href="manual-contabilidad.html">Manual</a>
-          <a href="descargar.html#contabilidad">Descargar</a>
-        </div>
-      </div>
-      <div class="menu-grupo actual">
-        <a href="facturacion.html">Facturación</a>
-        <button type="button" class="menu-boton" aria-expanded="false" aria-controls="submenu-facturacion" aria-label="Más de Facturación"></button>
-        <div class="submenu" id="submenu-facturacion">
-          <a href="facturacion.html">Qué hace</a>
-          <a href="garantia.html">Garantía legal</a>
-          <a href="manual.html">Manual</a>
-          <a href="descargar.html#facturacion">Descargar</a>
+        <button type="button" class="menu-boton" aria-expanded="false" aria-controls="submenu-que-hace">Qué hace</button>
+        <div class="submenu" id="submenu-que-hace">
+          <a href="facturacion.html">Facturación</a>
+          <a href="tesoreria.html">Tesorería</a>
+          <a href="impuestos.html">Impuestos</a>
+          <a href="nominas.html">Nóminas</a>
+          <a href="contabilidad.html">Contabilidad</a>
         </div>
       </div>
       <a href="precios.html">Precios</a>
@@ -95,9 +86,9 @@
         <button type="button" class="menu-boton" aria-expanded="false" aria-controls="submenu-ayuda">Ayuda</button>
         <div class="submenu" id="submenu-ayuda">
           <a href="preguntas.html">Preguntas</a>
+          <a href="manual.html">Manual</a>
           <a href="guias.html">Guías de VERI*FACTU</a>
-          <a href="manual-contabilidad.html">Manual de Contabilidad</a>
-          <a href="manual.html">Manual de Facturación</a>
+          <a href="garantia.html">Garantía legal</a>
         </div>
       </div>
       <a href="nosotros.html">Nosotros</a>
@@ -145,7 +136,7 @@
 
       <!-- Una factura de principio a fin, grabada con el programa -->
       <figure class="escenario">
-        <video src="capturas/hacer-factura.mp4" poster="capturas/hacer-factura.jpg" width="1280" height="760" autoplay muted loop playsinline aria-label="VeriFree Facturación: una factura de principio a fin, del cliente al PDF con su código QR de la AEAT"></video>
+        <video src="capturas/hacer-factura.mp4" poster="capturas/hacer-factura.jpg" width="1280" height="760" autoplay muted loop playsinline aria-label="VeriFree: una factura de principio a fin, del cliente al PDF con su código QR de la AEAT"></video>
       </figure>
     </div>
   </section>
@@ -170,7 +161,7 @@
       </header>
 
       <div class="explorador">
-        <div class="explorador-lista" role="tablist" aria-label="Lo que hace VeriFree Facturación">
+        <div class="explorador-lista" role="tablist" aria-label="Lo que hace la facturación de VeriFree">
           <button type="button" class="explorador-opcion activo" role="tab" aria-selected="true" aria-controls="funcion-0" id="opcion-0" data-duracion="21.5">
             <span class="explorador-num">01</span><span>Remisión automática VERI*FACTU a la AEAT</span>
           </button>
@@ -193,7 +184,7 @@
             <span class="explorador-num">07</span><span>Envío por email</span>
           </button>
           <button type="button" class="explorador-opcion" role="tab" aria-selected="false" aria-controls="funcion-8" id="opcion-8">
-            <span class="explorador-num">08</span><span>Agenda de clientes</span>
+            <span class="explorador-num">08</span><span>Clientes y proveedores</span>
           </button>
           <button type="button" class="explorador-opcion" role="tab" aria-selected="false" aria-controls="funcion-4" id="opcion-4">
             <span class="explorador-num">09</span><span>Multiempresa ilimitada</span>
@@ -225,7 +216,7 @@
           <article class="explorador-panel" id="funcion-2" role="tabpanel" aria-labelledby="opcion-2">
             <img src="capturas/libro.png" alt="Libro registro de facturas expedidas abierto en Excel, en el formato de la AEAT, con la base, el IVA y la retención de cada factura" width="1920" height="1140" loading="lazy">
             <h3>Libro registro oficial en Excel</h3>
-            <p>Un clic y tienes el libro registro de facturas expedidas en el formato de la AEAT: un Excel con el IVA y el IRPF, listo para mandárselo a tu asesoría o importarlo en <a href="contabilidad.html">VeriFree Contabilidad</a>.</p>
+            <p>Un clic y tienes el libro registro de facturas expedidas en el formato de la AEAT: un Excel con el IVA y el IRPF, listo para mandárselo a tu asesoría. Y si llevas con VeriFree tus <a href="impuestos.html">impuestos</a> o tu <a href="contabilidad.html">contabilidad</a>, cada factura ya está en tus libros.</p>
           </article>
           <article class="explorador-panel" id="funcion-3" role="tabpanel" aria-labelledby="opcion-3">
             <img src="capturas/borradores.png" alt="Pantalla Borradores de VeriFree: cada borrador dice si está listo para emitir o cuántos datos le faltan" width="1920" height="1140" loading="lazy">
@@ -243,9 +234,9 @@
             <p>Manda cada factura o presupuesto a tu cliente con un clic, desde tu propia cuenta de correo, con el PDF adjunto (y, en las facturas, también la factura electrónica) y el texto de tu plantilla. ¿Prefieres tu programa de correo? VeriFree te prepara el mensaje para enviarlo desde allí.</p>
           </article>
           <article class="explorador-panel" id="funcion-8" role="tabpanel" aria-labelledby="opcion-8">
-            <img src="capturas/clientes.png" alt="Pantalla Clientes de VeriFree: nombre, NIF, población, forma de pago y retención de cada cliente" width="1920" height="1140" loading="lazy">
-            <h3>Agenda de clientes</h3>
-            <p>Guarda tus clientes con sus datos, su forma de pago y su retención, o tráetelos de golpe desde el Excel o el CSV que exporta tu programa anterior. Al preparar una factura, buscas al cliente por su nombre o su NIF y se rellena solo. Cambiar un cliente nunca toca las facturas ya emitidas.</p>
+            <img src="capturas/clientes.png" alt="Pantalla Clientes y proveedores de VeriFree: nombre, NIF, población y forma de pago de cada uno" width="1920" height="1140" loading="lazy">
+            <h3>Clientes y proveedores</h3>
+            <p>Guarda tus clientes con sus datos y su forma de pago, o tráetelos de golpe desde el Excel o el CSV que exporta tu programa anterior. Al preparar una factura, buscas al cliente por su nombre o su NIF y se rellena solo. Cambiar un cliente nunca toca las facturas ya emitidas.</p>
           </article>
           <article class="explorador-panel" id="funcion-4" role="tabpanel" aria-labelledby="opcion-4">
             <img src="capturas/multiempresa.png" alt="Selector de empresas de VeriFree con varias empresas y autónomos y la opción de crear una nueva" width="1920" height="1140" loading="lazy">
@@ -268,8 +259,8 @@
 
       <div class="alcance">
         <div>
-          <h3>Solo facturación, y bien hecha</h3>
-          <p>VeriFree Facturación no es un programa de gestión ni pretende convertirse en uno: ni tesorería, ni CRM, ni ERP. Hace una cosa, y la hace entera: tus facturas, desde el presupuesto hasta la factura emitida, con todo lo que piden la AEAT y la ley, y lo justo alrededor para hacerlas rápido, cobrarlas por el banco y pasárselas a tu asesoría. La contabilidad va aparte, en <a href="contabilidad.html">VeriFree Contabilidad</a>, gratis.</p>
+          <h3>Y lo demás de VeriFree, gratis</h3>
+          <p>La facturación es uno de los módulos de VeriFree, y lo único que se paga. Cada factura que emites va sola a lo demás que uses, gratis: lo que te queda por cobrar en tu <a href="tesoreria.html">tesorería</a>, tus libros y tus modelos en <a href="impuestos.html">impuestos</a> y su asiento en tu <a href="contabilidad.html">contabilidad</a>. Se escribe una vez.</p>
         </div>
       </div>
     </div>
@@ -299,7 +290,7 @@
 
         <div class="codigo-bloque">
           <h3>Una persona al otro lado</h3>
-          <p>Con la licencia en vigor, te atendemos por teléfono, por WhatsApp y por correo con las dudas del programa y sus errores, o los de la AEAT. Contesta una persona, no un robot.</p>
+          <p>Con la licencia en vigor, te atendemos por teléfono, por WhatsApp y por correo con las dudas de todo el programa y sus errores, o los de la AEAT. Contesta una persona, no un robot.</p>
           <div class="acciones">
             <a class="btn btn-secundario btn-flecha" href="contacto.html"><span>Cómo contactar</span><svg class="flecha" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
@@ -307,7 +298,7 @@
 
         <div class="codigo-bloque">
           <h3>Y lo que no pagas</h3>
-          <p>Probarlo con la <a href="descargar.html#probar">demostración</a>, sin límite de tiempo. Preparar tu empresa, tus clientes y tus borradores, y hacer presupuestos y proformas de verdad, sin licencia. Y si un año no renuevas, el programa se sigue abriendo con todas tus facturas, para verlas y exportarlas: solo deja de emitir.</p>
+          <p>Todo lo demás de VeriFree: tus impuestos, tus nóminas, tu banco y tu contabilidad. Probar a emitir con la <a href="descargar.html#probar">demostración</a>, sin límite de tiempo. Preparar tus borradores y hacer presupuestos y proformas de verdad, sin licencia. Y si un año no renuevas, todo sigue funcionando: solo deja de emitir.</p>
           <div class="acciones">
             <a class="btn btn-secundario btn-flecha" href="precios.html"><span>Ver precios</span><svg class="flecha" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
@@ -329,7 +320,7 @@
             <thead>
               <tr>
                 <th scope="col">Qué comparamos</th>
-                <th scope="col" class="col-destacada">VeriFree Facturación <span class="badge-tabla">Escritorio</span></th>
+                <th scope="col" class="col-destacada">VeriFree <span class="badge-tabla">Escritorio</span></th>
                 <th scope="col">Plataformas en la nube <span class="badge-tabla">Pago mensual</span></th>
                 <th scope="col">Software clásico <span class="badge-tabla">Escritorio</span></th>
                 <th scope="col">Web de la AEAT <span class="badge-tabla">Gratuita</span></th>
@@ -355,7 +346,7 @@
                 </tr>
                 <tr>
                   <td><strong>Si dejas de pagar</strong></td>
-                  <td class="col-destacada"><span class="icono-si"><i class="m-si" aria-hidden="true"></i>Tus facturas siguen en tu ordenador</span><br><small>(no emites, pero puedes verlas y exportarlas)</small></td>
+                  <td class="col-destacada"><span class="icono-si"><i class="m-si" aria-hidden="true"></i>Todo sigue funcionando</span><br><small>(no emites, pero tus facturas siguen en tu ordenador)</small></td>
                   <td>Dejas de facturar, y tus facturas están en sus servidores</td>
                   <td>Dejas de facturar, por lo general</td>
                   <td>No se paga</td>
@@ -417,7 +408,7 @@
                 </tr>
                 <tr>
                   <td><strong>Contabilidad</strong></td>
-                  <td class="col-destacada"><span class="icono-si"><i class="m-si" aria-hidden="true"></i>Aparte y gratis, con VeriFree Contabilidad</span><br><small>(importa el libro de facturas emitidas)</small></td>
+                  <td class="col-destacada"><span class="icono-si"><i class="m-si" aria-hidden="true"></i>En el mismo programa, gratis</span><br><small>(con los impuestos, las nóminas y el banco)</small></td>
                   <td>Suele ser otro plan</td>
                   <td>Suele ser otro programa de pago</td>
                   <td><i class="m-no" aria-hidden="true"></i>No</td>
@@ -477,25 +468,25 @@
             <svg class="faq-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
           </summary>
           <div class="faq-respuesta">
-            <strong>Todavía no es obligatorio.</strong> Según el BOE, todos los que facturan con un programa tienen que estar adaptados desde el 6 de octubre de 2028; las fechas y sus fuentes, en <a href="que-es-verifactu.html">Qué es VERI*FACTU</a>. Puedes empezar antes con VeriFree Facturación: desde tu primera factura, cada una se envía a Hacienda al emitirla.
+            <strong>Todavía no es obligatorio.</strong> Según el BOE, todos los que facturan con un programa tienen que estar adaptados desde el 6 de octubre de 2028; las fechas y sus fuentes, en <a href="que-es-verifactu.html">Qué es VERI*FACTU</a>. Puedes empezar antes con VeriFree: desde tu primera factura, cada una se envía a Hacienda al emitirla.
           </div>
         </details>
         <details class="faq-item">
           <summary>
-            <span>¿Qué pago con la licencia de VeriFree Facturación?</span>
+            <span>¿Qué pago con la licencia de VeriFree?</span>
             <svg class="faq-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
           </summary>
           <div class="faq-respuesta">
-            El servicio y la responsabilidad. La ley exige que cada programa de facturación tenga un productor que declare bajo su responsabilidad que cumple el Reglamento VERI*FACTU y que responda si no es así, con multas de hasta 150.000 € por ejercicio y tipo de sistema (RD 1007/2023 y art. 201 bis LGT). Con la Licencia Oficial, ese productor es VeriFree, S.L.: responde de tu programa ante Hacienda, te da todas las versiones que publicamos mientras está en vigor y te atiende cuando lo necesitas. Lo demás no lo cobramos: puedes probarlo con la <a href="descargar.html#probar">demostración</a> y preparar en el programa tu empresa y tus clientes sin licencia.
+            El servicio y la responsabilidad. La ley exige que cada programa de facturación tenga un productor que declare bajo su responsabilidad que cumple el Reglamento VERI*FACTU y que responda si no es así, con multas de hasta 150.000 € por ejercicio y tipo de sistema (RD 1007/2023 y art. 201 bis LGT). Con la Licencia Oficial, ese productor es VeriFree, S.L.: responde de tu programa ante Hacienda, te da todas las versiones que publicamos mientras está en vigor y te atiende cuando lo necesitas, en todo el programa. Lo demás no lo cobramos: tus impuestos, tus nóminas, tu banco y tu contabilidad son gratis, y puedes probar a emitir con la <a href="descargar.html#probar">demostración</a>.
           </div>
         </details>
         <details class="faq-item">
           <summary>
-            <span>¿Puedo probar VeriFree Facturación antes de comprar la licencia?</span>
+            <span>¿Puedo probar a emitir facturas antes de comprar la licencia?</span>
             <svg class="faq-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
           </summary>
           <div class="faq-respuesta">
-            Sí. Descarga la <a href="descargar.html#probar">demostración</a> desde esta web, sin registrarte ni dar datos de pago y sin instalar nada. Es VeriFree con una empresa ficticia, sin límite de tiempo: puedes crear clientes, hacer facturas, rectificarlas, anularlas, ver el PDF y sacar el libro en Excel. No envía nada a Hacienda, y lo que sale va marcado como demostración y no tiene validez. Para facturar de verdad necesitas la Licencia Oficial, con la que VeriFree, S.L. responde del programa ante la AEAT.
+            Sí. Descarga la <a href="descargar.html#probar">demostración</a> desde esta web, sin registrarte ni dar datos de pago y sin instalar nada. Es VeriFree con una empresa ficticia, sin límite de tiempo: puedes hacer facturas, rectificarlas, anularlas, ver el PDF y sacar los libros. No envía nada a Hacienda, y lo que sale va marcado como demostración y no tiene validez. Para facturar de verdad necesitas la Licencia Oficial, con la que VeriFree, S.L. responde del programa ante la AEAT.
           </div>
         </details>
         <details class="faq-item">
@@ -507,7 +498,7 @@
             <strong>Sí, en cualquier momento y en diez minutos.</strong> No hace falta esperar al 1 de enero ni hacer migraciones complejas:
             <ul>
               <li><strong>Tus facturas anteriores se quedan donde están:</strong> Las facturas emitidas en tu programa antiguo ya están cerradas y declaradas; la ley solo exige conservarlas durante el plazo legal (en general, 4 años en lo tributario y 6 en lo mercantil) en archivo o en tu software anterior en modo consulta.</li>
-              <li><strong>Tus clientes, de golpe:</strong> En Clientes, «Importar…» los trae desde el Excel o el CSV que exporta tu programa anterior (o desde nuestra plantilla). Antes de importar ves cuáles están completos y qué les falta a los demás.</li>
+              <li><strong>Tus clientes, de golpe:</strong> En Clientes y proveedores, «Importar…» los trae desde el Excel o el CSV que exporta tu programa anterior (o desde nuestra plantilla). Antes de importar ves cuáles están completos y qué les falta a los demás.</li>
               <li><strong>Serie nueva:</strong> Abres una serie nueva (por ejemplo, la B o VF) y así no repites números de tu programa anterior; es 100 % legal (RD 1619/2012).</li>
               <li><strong>Encadenamiento VERI*FACTU automático:</strong> La normativa de la AEAT contempla expresamente el inicio o cambio de sistema; tu primera factura emitida en VeriFree se comunica a Hacienda como «primer registro del sistema», arrancando la cadena criptográfica sin ningún conflicto.</li>
             </ul>
@@ -519,10 +510,10 @@
             <svg class="faq-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
           </summary>
           <div class="faq-respuesta">
-            <strong>Tus facturas siguen en tu ordenador.</strong> El programa se abre y puedes verlas, sacar sus PDF y el libro en Excel; lo que no hace es emitir facturas nuevas. La licencia se comprueba sin conexión y vale hasta su fecha, pase lo que pase con nosotros.
+            <strong>Todo sigue funcionando.</strong> Tus facturas siguen en tu ordenador, con sus PDF y tus libros, y sigues llevando tus impuestos y tu contabilidad; lo que no hace es emitir facturas nuevas. La licencia se comprueba sin conexión y vale hasta su fecha, pase lo que pase con nosotros.
           </div>
         </details>
-        <div class="seguir"><a class="btn btn-secundario btn-flecha" href="preguntas.html#facturacion"><span>Todas las preguntas de Facturación</span><svg class="flecha" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        <div class="seguir"><a class="btn btn-secundario btn-flecha" href="preguntas.html#facturacion"><span>Todas las preguntas de facturación</span><svg class="flecha" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
     </div>
   </section>
@@ -554,30 +545,29 @@
           <img src="icono.svg" alt="Logotipo VeriFree" width="28" height="28">
           VeriFree
         </div>
-        <p>Programas para Windows, con tus datos en tu ordenador: Contabilidad, gratis, y Facturación, adaptado al Reglamento VERI*FACTU.</p>
+        <p>Un programa para Windows, con tus datos en tu ordenador: gratis, salvo emitir facturas con VERI*FACTU.</p>
       </div>
 
       <div class="pie-col">
-        <h5>VeriFree Contabilidad</h5>
+        <h5>Qué hace</h5>
         <ul class="pie-enlaces">
-          <li><a href="contabilidad.html">Qué hace</a></li>
-          <li><a href="manual-contabilidad.html">Manual de uso</a></li>
-          <li><a href="descargar.html#contabilidad">Descargar</a></li>
+          <li><a href="facturacion.html">Facturación</a></li>
+          <li><a href="tesoreria.html">Tesorería</a></li>
+          <li><a href="impuestos.html">Impuestos</a></li>
+          <li><a href="nominas.html">Nóminas</a></li>
+          <li><a href="contabilidad.html">Contabilidad</a></li>
         </ul>
-        <h5>VeriFree Facturación</h5>
+        <h5>VeriFree</h5>
         <ul class="pie-enlaces">
-          <li><a href="facturacion.html">Qué hace</a></li>
           <li><a href="precios.html">Precios</a></li>
-          <li><a href="garantia.html">Garantía legal</a></li>
-          <li><a href="manual.html">Manual de uso</a></li>
-          <li><a href="descargar.html#facturacion">Descargar</a></li>
-        </ul>
-        <h5>Ayuda</h5>
-        <ul class="pie-enlaces">
+          <li><a href="descargar.html">Descargar</a></li>
           <li><a href="preguntas.html">Preguntas</a></li>
+          <li><a href="manual.html">Manual de uso</a></li>
           <li><a href="guias.html">Guías de VERI*FACTU</a></li>
+          <li><a href="garantia.html">Garantía legal</a></li>
         </ul>
       </div>
+
 
       <div class="pie-col">
         <h5>Sede y titularidad legal</h5>
