@@ -275,6 +275,127 @@
         <p>Ahí mismo puedes guardar una copia de cada factura firmada en una carpeta de archivo, por año y mes. La predeterminada está dentro de la carpeta de la empresa, así que entra en la copia de seguridad; también puedes elegir otra, por ejemplo una que compartas con tu asesoría.</p>
         <p>En Facturas emitidas, <strong>Guardar firmada</strong> ofrece la <strong>Factura electrónica (XML)…</strong>, para enviarla al cliente, y el <strong>PDF firmado…</strong>, que prueba quién la expidió y que no se ha cambiado. El PDF firmado no se guarda en el programa: se firma cada vez que lo pides.</p>
       </section>
+
+      <section id="compras">
+        <h2>6. Compras</h2>
+        <p>Con el módulo Impuestos: las facturas de tus proveedores y, si quieres, el libro de tus bienes de inversión.</p>
+
+        <h3 id="recibidas">Facturas recibidas</h3>
+        <p>El libro registro de facturas recibidas del periodo, por orden de recepción, con su número de recepción en el año (el que escribes en el papel para encontrarla), la factura, el proveedor, la base, el IVA y el total. Arriba, lo que suman por tipo de IVA. El buscador busca por número, proveedor, NIF, importe o número de recepción.</p>
+        <p><strong>Nueva factura recibida</strong> abre la pantalla de una factura, que se copia del papel:</p>
+        <ol>
+          <li><strong>El proveedor,</strong> por su nombre o su NIF. Si aún no existe, al pie de la lista se crea, y queda en Clientes y proveedores. Si ya tiene facturas, se propone lo de la última: el concepto de gasto, el IVA y la retención.</li>
+          <li><strong>El número, la fecha de la factura y la de recepción,</strong> que decide el trimestre en que se deduce el IVA y sigue a la de la factura mientras no la cambies; y, si lo dice, el vencimiento.</li>
+          <li><strong>Las líneas,</strong> como en el papel: el <strong>concepto de gasto</strong> (compras, suministros, servicios profesionales…, en un desplegable), una descripción si quieres, el IVA, la retención y la base. La retención se pone sola por el concepto y el proveedor: la de un profesional o la de un alquiler. Una base en negativo resta (un descuento, un abono).</li>
+        </ol>
+        <p>A la derecha, los <strong>totales</strong>, solo para leer: base imponible, IVA y total, para compararlos con los del papel. Debajo, <strong>Para guardar falta</strong>, con lo que lo impide. <strong>Guardar y volver</strong> la guarda; <strong>Guardar y otra</strong> deja otra en blanco, para apuntar muchas seguidas. Si ya está pagada (un ticket, o una que apuntas después de pagarla), marca <strong>Ya está pagada</strong> y elige el día y la caja o el banco.</p>
+        <p><strong>Facturas sin IVA porque lo declaras tú:</strong> las de empresas de otros países (Google, Microsoft, Meta…) y las de obras entre empresas suelen venir sin IVA. La casilla que sale para ellas pone el IVA soportado y el devengado, con la misma cuota, y van a sus casillas del 303.</p>
+        <p>Con el módulo Contabilidad, debajo de las líneas, el apartado <strong>Contabilidad</strong> enseña el asiento tal como se apunta, al día según escribes: guardar es tu visto bueno. Ahí solo se cambia el concepto del asiento (<strong>Automático</strong> o <strong>A mano</strong>) y, con <strong>Cambiar</strong>, si el proveedor va a la 400 (proveedores) o a la 410 (acreedores por prestación de servicios).</p>
+        <h3 id="leer">Leer una factura con tu inteligencia artificial</h3>
+        <p>Si has conectado tu inteligencia artificial en <a href="#ia">Empresa › Inteligencia artificial</a>, <strong>Leer documento…</strong> manda la factura (PDF o foto) a tu inteligencia artificial, que la lee, y la deja escrita en la pantalla: el proveedor, el número, las fechas y las líneas del papel con su IVA y su retención. Solo lee: lo que se apunta lo hace el programa, como si lo hubieras escrito tú. <strong>Ver el documento</strong> lo abre al lado para comprobarlo antes de guardar. El documento no se guarda en el programa.</p>
+        <h3>Con una factura elegida</h3>
+        <dl>
+          <dt>Abrir</dt>
+          <dd>La factura en su pantalla, para verla o cambiarla. También con doble clic. Desde allí, <strong>Borrar…</strong> la borra con lo apuntado.</dd>
+          <dt>Duplicar</dt>
+          <dd>Otra del mismo proveedor, sin número ni fecha.</dd>
+          <dt>Rectificar…</dt>
+          <dd>Su factura rectificativa, enlazada a ella (ver <a href="#rectificativas-recibidas">Rectificativas recibidas</a>).</dd>
+          <dt>Marcar pagada… y Devuelto…</dt>
+          <dd>Con el módulo Tesorería. Ver <a href="#cobros">Cobros y pagos</a>.</dd>
+        </dl>
+        <h3 id="rectificativas-recibidas">Rectificativas recibidas</h3>
+        <p><strong>Rectificar…</strong> pregunta cómo viene la rectificativa y abre una factura nueva del mismo proveedor, enlazada a la que rectifica:</p>
+        <ul>
+          <li><strong>Por diferencias:</strong> lleva solo lo que cambia (un abono de 200 €, por ejemplo). Salen los conceptos de la original sin importes, y escribes lo que cambia; lo que baja, en negativo.</li>
+          <li><strong>Por sustitución:</strong> lleva la factura entera, como queda. Salen las líneas de la original, para dejarlas como vienen en la nueva. Al guardarla, lo apuntado lleva también la original al revés, así que queda la diferencia, que es lo que cuenta en el IVA. En el libro, la sustituida sale en negativo y detrás la rectificativa.</li>
+        </ul>
+        <p>Una rectificativa recibida corrige el IVA en el trimestre en que la recibes, sin tocar la original. Las rectificativas, emitidas y recibidas, van aparte en el 303 y el 390, en sus casillas.</p>
+
+        <h3 id="bienes">Bienes de inversión</h3>
+        <p>Con el módulo Bienes de inversión: el libro de los bienes que se amortizan (un ordenador, una furgoneta, el mobiliario), año a año. <strong>Nuevo bien</strong> pide la factura de compra, si está entre las recibidas (de ella salen su número y su proveedor, que pide el libro de un autónomo), la descripción del bien, la cuenta, desde cuándo funciona, el coste y el porcentaje al año. Al elegir la cuenta te dice el máximo de la tabla de Hacienda y lo propone, y la ventana enseña lo que amortizará cada año. Un bien que viene de otro programa o de una hoja de cálculo puede traer lo ya amortizado hasta el 31 de diciembre de un año. Cuando deja de estar (vendido, roto), se da de baja en su ventana, con la fecha y el motivo.</p>
+        <p>Se calcula en línea recta, por los días que ha funcionado cada año. La tabla enseña lo de cada bien en el año elegido: lo de antes, lo del año y lo pendiente. Sin el módulo Contabilidad, lo que dice el libro cuenta solo en tu libro de gastos, el 130 y la renta. Con él, debajo de la tabla, si está apuntada la amortización del año; si no, <strong>Apuntar la amortización</strong> abre el asiento escrito el 31 de diciembre, para revisarlo y guardarlo. Si los bienes de una cuenta no suman lo que tiene, lo avisa en ámbar.</p>
+        <p><strong>Ver el listado</strong> saca el libro del año en PDF; <strong>Ver el cuadro</strong>, la ficha de cada bien con lo de cada año; y <strong>Cuadro en Excel…</strong>, el cuadro en una hoja de cálculo. Para traer un libro que llevabas en otra parte, <strong>Importar…</strong>: descarga la plantilla, rellena una fila por bien con lo amortizado hasta el último año terminado y ábrela; antes de importar ves qué pasará con cada bien. No apunta nada: lo de esos años ya está en tus libros de entonces.</p>
+      </section>
+
+      <section id="nominas">
+        <h2>7. Nóminas</h2>
+        <p>Con el módulo Nóminas. Se anotan las nóminas que hace tu gestoría, una por trabajador y mes, como vienen en el papel: VeriFree no las calcula. Sus retenciones van solas al 111 y al 190.</p>
+        <h3>Trabajadores</h3>
+        <p>A quienes se anotan las nóminas, con su nombre y apellidos, su NIF (el DNI o, si es extranjero, el NIE) y, cuando deja la empresa, su fecha de baja. No están en Clientes y proveedores: sus datos solo los usan sus nóminas y los modelos de sus retenciones. Uno con nóminas no se borra: se le pone la fecha de baja.</p>
+        <h3>Nóminas</h3>
+        <p>Las del año elegido, con el devengado, la Seguridad Social del trabajador, el IRPF, el líquido y la Seguridad Social de la empresa de cada una. <strong>Nueva nómina</strong> trae los importes de la última de ese trabajador, para cambiar lo que varíe:</p>
+        <ul>
+          <li><strong>El trabajador y el mes</strong> de la nómina; lo apuntado va al último día del mes.</li>
+          <li><strong>Total devengado:</strong> el bruto, todo lo devengado en el mes.</li>
+          <li><strong>Seguridad Social del trabajador:</strong> la suma de lo que se le descuenta por contingencias comunes, desempleo, formación profesional y MEI.</li>
+          <li><strong>Retención del IRPF.</strong></li>
+          <li><strong>Seguridad Social a cargo de la empresa,</strong> al pie de la nómina: la paga la empresa además del bruto.</li>
+        </ul>
+        <p>A la derecha, el <strong>líquido a percibir</strong>, para compararlo con el de la nómina, y el <strong>coste para la empresa</strong>. Con el módulo Contabilidad, debajo, el asiento tal como se apunta. <strong>Guardar y otra</strong> deja otra en blanco, para el siguiente trabajador.</p>
+        <p>Con el módulo Tesorería, la lista dice además cómo está el pago del líquido y el de los seguros sociales de cada mes, que vencen el último día del mes siguiente. <strong>Marcar pagada…</strong> apunta el pago del líquido de la elegida; <strong>Seguros sociales pagados…</strong>, el de los seguros sociales de su mes, de todas sus nóminas a la vez, como los carga el banco. Con <strong>Por pagar</strong> o <strong>Vencidas</strong>, <strong>Marcar pagadas…</strong> apunta de una vez lo que ya pagaste sin apuntarlo. Desde el extracto del banco se reconocen solos (ver <a href="#banco">Banco</a>).</p>
+      </section>
+
+      <section id="tesoreria">
+        <h2>8. Tesorería</h2>
+        <p>Con el módulo Tesorería: los cobros y los pagos de tus facturas y nóminas, el banco, la previsión de los próximos meses y, si facturas con VeriFree, las remesas de recibos.</p>
+
+        <h3 id="cobros">Cobros y pagos</h3>
+        <p>En Facturas emitidas, Facturas recibidas y Nóminas, la columna del cobro o del pago dice cómo está cada una: cuándo vence, si está cobrada o pagada (en gris), si el banco la devolvió o si ha vencido. Arriba, <strong>Todas</strong>, <strong>Por cobrar</strong> (o <strong>Por pagar</strong>) y <strong>Vencidas</strong>: las dos últimas enseñan lo que queda de todos los años, porque una factura de diciembre sin cobrar sigue pendiente en enero. Escribe un cliente con «Por cobrar» y sabrás lo que te debe; al pie, lo que suma.</p>
+        <ul>
+          <li><strong>Marcar cobrada…</strong> (o <strong>Marcar pagada…</strong>) apunta el cobro de la factura elegida: el día, la caja o el banco y el importe, que es lo que queda; menos, si es una parte.</li>
+          <li>Con «Por cobrar» o «Vencidas», <strong>Marcar cobradas…</strong> apunta de una vez el cobro de todas las que ves, cada una por lo que le queda: para las ya cobradas sin apuntar, o varias que llegan juntas. Al marcar el módulo Tesorería con facturas ya hechas, <strong>Empresa › Módulos</strong> te dice cuántas quedan y cómo marcarlas así.</li>
+          <li>Lo más cómodo es el extracto del banco, que reconoce solo lo que cobra o paga cada movimiento (ver <a href="#banco">Banco</a>).</li>
+        </ul>
+        <p><strong>Qué queda de cada factura</strong> sale de la cuenta de su cliente o su proveedor: lo facturado menos lo cobrado. Un cobro marcado en una factura la salda a ella. Un cobro escrito a mano, cuenta contra cuenta, salda la factura más antigua del cliente; para saldar otra, márcala en <strong>En los libros</strong> de «Nuevo asiento». Un anticipo, un abono o lo que sobra de un cobro saldan solos la siguiente factura.</p>
+        <p>Al abrir una factura, lo dice con palabras: «Cobrada el 05/10/2026», «Cobrada en parte… Quedan 71,00 €» o «Sin cobrar», con su vencimiento. <strong>«Cobrada»</strong> o <strong>«Pagada»</strong> quiere decir que el dinero entró o salió de la caja o del banco. Si lo que la saldó no fue dinero (un abono, una compensación), dice <strong>«Saldada»</strong> y con qué: «Saldada con el abono R-3 del 20/10/2026». La que anuló su rectificativa por sustitución, «Sustituida».</p>
+        <h3>Recibos devueltos</h3>
+        <p>Cuando el banco devuelve un recibo cobrado (o un pago hecho), elige la factura y pulsa <strong>Devuelto…</strong>: apunta la devolución por el importe del último cobro y desde su banco. La factura vuelve a «Por cobrar», con «Devuelto» en ámbar, y al abrirla dice lo cobrado y lo devuelto. El siguiente cobro la salda como cualquier otro.</p>
+
+        <h3 id="banco">Banco</h3>
+        <p>Una tarjeta por cada cuenta del banco de <strong>Empresa › Cuentas del banco</strong>, con su saldo según lo apuntado y hasta qué día está apuntado su extracto; la marcada como <strong>la de cobrar</strong> es la que sale en las facturas y en las remesas. Si aún no tienes ninguna, abre su extracto: la cuenta se añade al apuntarlo.</p>
+        <p><strong>Apuntar el extracto…</strong> abre el archivo en Norma 43 que da la web de cualquier banco español, y la cuenta se reconoce por su IBAN. Cada movimiento sale con lo que se propone y por qué:</p>
+        <ul>
+          <li><strong>Ya está:</strong> ya hay algo apuntado del mismo importe en esa cuenta, a pocos días. Así puedes cargar otra vez el mismo extracto, o uno que se solapa, sin repetir nada.</li>
+          <li><strong>Las facturas que salda:</strong> las del cliente o el proveedor con lo que queda de ese importe, o las de un mismo día que suman el importe. También las nóminas: el líquido de un trabajador o los seguros sociales del mes.</li>
+          <li><strong>Como la última vez:</strong> la cuenta de un movimiento parecido que ya apuntaste. El programa aprende solo.</li>
+          <li><strong>Falta la cuenta</strong>, en ámbar: escríbela, por su número o su nombre.</li>
+        </ul>
+        <p>Debajo de la lista, lo del movimiento elegido: las facturas que salda, que puedes cambiar, y, con el módulo Contabilidad, el asiento que se apuntará. Si algo se crea al apuntar (una cuenta del banco nueva, una subcuenta), lo dice antes. <strong>Apuntar</strong> crea de una vez lo de cada movimiento marcado. Lo que necesita más de dos apuntes (una nómina con todos sus importes, la cuota de un préstamo) se escribe con <strong>Escribirlo como asiento…</strong>, que abre «Nuevo asiento» con la línea del banco puesta.</p>
+
+        <h3 id="prevision">Previsión</h3>
+        <p>Lo que va a entrar y a salir del banco en los próximos tres meses: lo que queda de cada factura por su vencimiento, las nóminas y los modelos de Hacienda por su plazo. Sale de lo apuntado: no se escribe nada. Arriba, lo que hay hoy en el banco, lo <strong>vencido sin cobrar</strong> y lo <strong>vencido sin pagar</strong>, con <strong>Ver lo vencido</strong> para verlo uno a uno. Debajo, semana a semana, lo que entra, lo que sale y el saldo previsto, en rojo si queda en negativo; al elegir una semana, lo que trae. Lo vencido no entra en el saldo previsto: no se sabe cuándo se cobrará o se pagará.</p>
+
+        <h3 id="remesas">Remesas</h3>
+        <p>Con el módulo Remesas, si facturas con VeriFree. Cobras de una vez las facturas domiciliadas: generas el fichero de adeudos directos SEPA y lo subes en la web de tu banco. La pantalla enseña las remesas que has generado.</p>
+        <ol>
+          <li>Pulsa <strong>Nueva remesa</strong>. Salen las facturas domiciliadas del periodo que elijas, y vienen marcadas las que aún no han ido en ninguna remesa; la columna <strong>Última remesa</strong> dice en cuál ha ido cada una. Marca o desmarca las que quieras, por ejemplo para volver a cobrar un recibo devuelto.</li>
+          <li>Las que aún no se pueden cobrar llevan un aviso en lugar de la casilla; al pasar el ratón por él, dice qué falta. Si es la orden de domiciliación del cliente, elige la factura y pulsa <strong>Orden de domiciliación…</strong> para escribir su referencia y la fecha en que el cliente la firmó. Si aún no la tiene, <strong>Orden para firmar</strong> te da el modelo de la banca española, relleno, para imprimirlo.</li>
+          <li>Para cobrar por remesa una factura de otra forma de pago, o en otra cuenta, marca <strong>Ver también las de otras formas de pago</strong> y usa <strong>Cuenta para el cobro…</strong>: la factura no cambia.</li>
+          <li>Elige el día de cobro en <strong>Cobrar el</strong> (de entrada, el primero posible: el banco necesita el fichero con unos días de antelación) y pulsa <strong>Generar remesa…</strong>, que crea el fichero para el banco y su listado en PDF.</li>
+        </ol>
+        <figure class="captura">
+          <img src="capturas/remesas.png" alt="Nueva remesa con las facturas domiciliadas del mes marcadas para cobrarlas" width="1920" height="1140" loading="lazy">
+          <figcaption>Datos de ejemplo.</figcaption>
+        </figure>
+        <p>Generar la remesa no da las facturas por cobradas: se marcan cuando el banco abona la remesa, desde el extracto o con <strong>Marcar cobradas…</strong>. En la lista de remesas, <strong>Guardar fichero para el banco…</strong> lo vuelve a guardar y <strong>Ver</strong> enseña su PDF. <strong>Borrar…</strong> quita una remesa, por ejemplo si no la llegaste a subir: las facturas no cambian. El identificador de acreedor se calcula de tu NIF; si tu banco te ha dado un código comercial distinto de 000, cámbialo con <strong>Cambiar</strong>, junto al identificador, en Nueva remesa.</p>
+      </section>
+
+      <section id="contactos">
+        <h2>9. Clientes y proveedores</h2>
+        <p>Una sola lista para clientes y proveedores, para no escribir sus datos cada vez: al hacer una factura, emitida o recibida, se buscan por el nombre o el NIF. Que sea cliente, proveedor o las dos cosas sale de sus facturas: no se elige.</p>
+        <ul>
+          <li><strong>Nuevo contacto</strong> o <strong>Abrir la ficha</strong> la abren a página completa: sus datos fiscales, su email (para enviarle las facturas), su forma de pago y, si paga por domiciliación, su IBAN. La provincia sale sola del código postal. Para uno de otro país, el enlace del documento extranjero pide el país y el número.</li>
+          <li>Se puede guardar aunque le falten datos y completarlo después. Si facturas con VeriFree, a la derecha se dice <strong>Para facturarle falta</strong>: lo que pide una factura y se exige al emitirla.</li>
+          <li>A la derecha están sus facturas (cuántas y la última); <strong>Ver sus facturas</strong> te lleva a ellas en Facturas emitidas, con sus totales. <strong>Nueva factura</strong> crea un borrador con sus datos y su forma de pago.</li>
+          <li>Uno con facturas o asientos no se borra.</li>
+        </ul>
+        <p>Los datos del cliente se copian en cada factura al emitirla: cambiar o borrar un contacto no toca las facturas ya emitidas. Si cambia de domicilio, cámbialo en su ficha y las próximas facturas saldrán con el nuevo. Su NIF y su provincia, que piden el 347, el 190 y el 180, se cambian siempre aquí.</p>
+        <h3>Importar de otro programa</h3>
+        <p><strong>Importar…</strong> trae los contactos desde un Excel (.xlsx) o un CSV: el que exporta tu programa anterior o nuestra plantilla (<strong>Descargar la plantilla</strong>, en la misma pantalla). La primera fila lleva los títulos de las columnas; VeriFree reconoce los habituales (NIF o CIF, Nombre o Razón social, Dirección, C.P., Población o Localidad, País, Forma de pago, IBAN y Email). Solo hace falta el nombre.</p>
+        <p>Antes de importar ves qué pasará con cada fila: las nuevas se importan; las que ya están (por su NIF) se dejan igual o, si lo marcas, se actualizan con los datos del archivo; y las que tienen algún error no se importan y se dice por qué, para que las corrijas en el archivo y lo vuelvas a importar.</p>
+        <p class="aviso">Si los archivos antiguos son .xls, ábrelos en Excel y guárdalos como «Libro de Excel (.xlsx)» o como CSV.</p>
+      </section>
 <!--RESTO-->
     </article>
   </div>
