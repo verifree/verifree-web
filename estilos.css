@@ -1583,6 +1583,10 @@ summary::-webkit-details-marker {
   line-height: 1.4;
 }
 
+.legal-texto > h3:first-child {
+  margin: 0 0 0.5rem;
+}
+
 .sanciones {
   display: grid;
   gap: 0.75rem;
@@ -1611,6 +1615,10 @@ summary::-webkit-details-marker {
 
 .auditoria p {
   font-size: 0.9375rem;
+}
+
+.auditoria p + p {
+  margin-top: 0.75rem;
 }
 
 .legal-lateral {
