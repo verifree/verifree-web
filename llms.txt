@@ -1,0 +1,62 @@
+# VeriFree
+
+> Programa para Windows 10 y 11, con los datos en el ordenador del usuario, para autónomos y sociedades pequeñas en
+> España: facturas con VERI*FACTU, compras, impuestos, nóminas, tesorería y contabilidad. Es gratis salvo emitir
+> facturas, que pide la Licencia Oficial: 79 € + IVA al año por NIF. Lo hace VeriFree, S.L., de Alicante.
+
+Para preguntas sobre cómo se usa, la fuente es el Manual; para lo que es gratis, la licencia y los datos, las preguntas
+frecuentes. Las guías explican VERI*FACTU con las fuentes oficiales.
+
+## Manual
+
+- [Manual de uso](https://verifree.es/manual.html): instalar, crear la empresa, ventas, envío a la AEAT, compras,
+  nóminas, tesorería, clientes y proveedores, obligaciones fiscales, contabilidad, empresa y copias de seguridad.
+
+## Preguntas frecuentes
+
+- [Preguntas frecuentes](https://verifree.es/preguntas.html): qué es gratis y qué se paga, dónde están los datos, copias
+  de seguridad, si hace falta saber contabilidad, si presenta los modelos, empezar a mitad de año, VERI*FACTU, el
+  certificado digital, la demostración, pasarse desde otro programa, la renovación y el soporte.
+
+## El programa
+
+- [Inicio](https://verifree.es/index.html): qué es VeriFree y qué hace.
+- [Facturación](https://verifree.es/facturacion.html): facturas enviadas a la AEAT con VERI*FACTU y preparadas como
+  factura electrónica firmada; presupuestos, recurrentes y remesas SEPA.
+- [Impuestos](https://verifree.es/impuestos.html): libros registro y casillas del 303, el 130, el 111 y los demás
+  modelos, con su calendario, sin llevar contabilidad.
+- [Nóminas](https://verifree.es/nominas.html): las nóminas que hace la gestoría, anotadas; sus retenciones van al 111 y
+  al 190, y sus pagos, a tesorería y contabilidad.
+- [Tesorería](https://verifree.es/tesoreria.html): cobros y pagos pendientes, el extracto del banco en Norma 43, la
+  previsión de los próximos tres meses y las remesas SEPA.
+- [Contabilidad](https://verifree.es/contabilidad.html): asientos a partir de facturas, cobros y nóminas; diario,
+  balance, cierre del ejercicio y libros para el Registro Mercantil.
+- [Precios](https://verifree.es/precios.html): qué es gratis, qué incluye la Licencia Oficial y el descuento desde la
+  segunda licencia.
+- [Descargar](https://verifree.es/descargar.html): el programa y la demostración para probar a emitir sin licencia.
+- [Contacto](https://verifree.es/contacto.html): teléfono, WhatsApp y correo.
+
+## Guías sobre VERI*FACTU
+
+- [Qué es VERI*FACTU y a quién obliga](https://verifree.es/que-es-verifactu.html): fechas del BOE, aplazamiento a
+  octubre de 2028, multas y opciones.
+- [VERI*FACTU y factura electrónica](https://verifree.es/verifactu-factura-electronica.html): en qué se diferencian, a
+  quién obliga cada una y desde cuándo.
+- [Cómo saber si tu programa cumple VERI*FACTU](https://verifree.es/programa-cumple-verifactu.html): la declaración
+  responsable, el QR y la frase de la factura, y el cotejo.
+- [Certificado para VERI*FACTU y apoderamiento IZ860](https://verifree.es/certificado-verifactu.html): qué certificado
+  hace falta y cómo apoderar a un empleado o a la gestoría.
+- [Programas VERI*FACTU: tipos y precios](https://verifree.es/programas-verifactu-precios.html): en la nube, de
+  escritorio, con licencia, la aplicación de la AEAT o de software libre.
+- [VERI*FACTU gratis](https://verifree.es/verifactu-gratis.html): las formas gratis de cumplir y qué supone cada una.
+- [VERI*FACTU con software libre](https://verifree.es/verifactu-software-libre.html): quién es el productor y quién
+  firma la declaración responsable.
+
+## Condiciones
+
+- [Condiciones de uso](https://verifree.es/uso.html): lo gratis, sin servicio y tal cual.
+- [Condiciones de compra](https://verifree.es/condiciones.html): la Licencia Oficial, renovación, actualizaciones,
+  soporte y garantía.
+- [Garantía legal](https://verifree.es/garantia.html): quién responde ante Hacienda como productor.
+- [Política de privacidad](https://verifree.es/privacidad.html): una web sin cookies ni rastreo.
+- [Quiénes somos](https://verifree.es/nosotros.html): VeriFree, S.L.
