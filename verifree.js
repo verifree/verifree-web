@@ -127,6 +127,23 @@
     programar();
   }
 
+  /* Lo que se marca al crear la empresa: cada opción enseña su captura */
+  var muestra = document.querySelector('.muestra');
+  if (muestra) {
+    var opcionesMuestra = [].slice.call(muestra.querySelectorAll('.muestra-opcion'));
+    opcionesMuestra.forEach(function (opcion) {
+      opcion.addEventListener('click', function () {
+        opcionesMuestra.forEach(function (o) {
+          var activa = o === opcion;
+          o.classList.toggle('activo', activa);
+          o.setAttribute('aria-selected', activa ? 'true' : 'false');
+          var panel = document.getElementById(o.getAttribute('aria-controls'));
+          if (panel) panel.classList.toggle('activo', activa);
+        });
+      });
+    });
+  }
+
   /* Titular de portada que aparece palabra a palabra */
   var titular = document.querySelector('.portada h1');
   if (titular && !sinMovimiento) {

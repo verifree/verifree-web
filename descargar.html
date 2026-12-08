@@ -89,9 +89,10 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Todo el programa, sin límite de empresas, y sin conexión salvo para enviar a la AEAT.</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Para emitir, la Licencia Oficial de cada empresa: te llega por correo al comprarla y se carga en el mismo programa.</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Cómo se usa, en el <a href="manual.html">manual</a>.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>El instalador todavía no está publicado: mientras, pruébalo con la demostración.</span></li>
           </ul>
           <div class="acciones">
-            <a class="btn btn-primario" href="https://github.com/verifree/verifree/releases/latest/download/VeriFree-instalador.exe" download>Descargar VeriFree</a>
+            <a class="btn btn-primario" href="#probar">Probar la demostración</a>
             <a class="plan-enlace" href="precios.html#planes">Comprar licencia</a>
           </div>
         </article>
@@ -142,7 +143,7 @@
         <p><strong>En el mismo equipo,</strong> vuelve a instalarlo: desinstalar quita el programa, nunca tus datos, y los encontrarás como estaban.</p>
         <p><strong>En un equipo nuevo,</strong> haz antes una copia en <strong>Empresa › Copias de seguridad</strong>. Instala VeriFree en el nuevo y, al abrirlo, pulsa <strong>Restaurar una copia…</strong> en vez de crear la empresa. Tu licencia va en la copia; tu certificado digital, no: hay que volver a instalarlo en ese equipo. Más detalle en <a href="manual.html#copias">Copias de seguridad</a>.</p>
         <h3>Comprueba que el archivo es el original</h3>
-        <p>Cada instalador oficial tiene su huella SHA-256 pública. Si coincide, el archivo no ha sido alterado. En las <a href="https://github.com/verifree/verifree/releases" target="_blank" rel="noopener">notas de publicación</a> de cada versión oficial están su huella y su declaración responsable firmada.</p>
+        <p>Cada instalador oficial tiene su huella SHA-256 pública. Si coincide, el archivo no ha sido alterado. En las notas de publicación de cada versión oficial están su huella y su declaración responsable firmada.</p>
         <p>Comprobar en PowerShell: <code><span class="sin-corte">Get-FileHash</span> <span class="sin-corte">.\VeriFree-instalador.exe</span> <span class="sin-corte">-Algorithm SHA256</span></code></p>
 
         <h2 id="probar">La demostración</h2>

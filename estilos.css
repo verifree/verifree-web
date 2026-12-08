@@ -3410,6 +3410,92 @@ p.aviso {
   box-shadow: var(--sombra-captura);
 }
 
+/* Inicio: lo que se marca al crear la empresa, con la captura de cada opción */
+.muestra {
+  max-width: 68rem;
+  margin: 0 auto clamp(3rem, 6vw, 4.5rem);
+}
+.muestra-lema {
+  margin: 0 0 1rem;
+  color: var(--tinta);
+  font-weight: 600;
+  text-align: center;
+}
+.muestra-opciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 1.5rem;
+  padding: 0.3rem;
+  background: var(--blanco);
+  border-radius: var(--radio-control);
+  box-shadow: 0 0 0 1px var(--borde-2), var(--sombra);
+}
+.muestra-opcion {
+  padding: 0.55rem 1.1rem;
+  color: var(--tinta-2);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 560;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radio-control);
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.muestra-opcion:hover { color: var(--tinta); }
+.muestra-opcion.activo {
+  color: var(--blanco);
+  background: var(--marino);
+}
+.muestra-opcion:focus-visible {
+  outline: 2px solid var(--naranja);
+  outline-offset: 2px;
+}
+.muestra-capturas { display: grid; }
+.muestra-panel {
+  grid-area: 1 / 1;
+  margin: 0;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.35s var(--curva), visibility 0s 0.35s;
+}
+.muestra-panel.activo {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.35s var(--curva);
+}
+.muestra-panel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: var(--sombra-captura);
+}
+.muestra-panel figcaption {
+  margin-top: 1rem;
+  color: var(--tinta-3);
+  font-size: 0.9063rem;
+  text-align: center;
+}
+@media (max-width: 560px) {
+  .muestra-opciones {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+    border-radius: var(--radio);
+  }
+  .muestra-opcion {
+    padding: 0.55rem 0.4rem;
+    font-size: 0.875rem;
+    line-height: 1.25;
+    border-radius: 10px;
+  }
+}
+
 .modulos {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
