@@ -2283,6 +2283,12 @@ summary::-webkit-details-marker {
   color: var(--tinta-2);
 }
 
+/* Un apartado con varios párrafos: la raya, solo tras el último. */
+.texto dd:has(+ dd) {
+  padding-bottom: 0.3rem;
+  border-bottom: 0;
+}
+
 .texto-pagina .btn {
   margin-top: 0.5rem;
 }
