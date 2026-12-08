@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Descargar · VeriFree</title>
-<meta name="description" content="Descarga VeriFree, gratis salvo emitir facturas, o la demostración para probar a emitir, sin instalar nada. Para Windows 10 y 11.">
+<meta name="description" content="Descarga VeriFree, gratis salvo emitir facturas, para Windows 10 y 11. Y, si quieres verlo antes en marcha, la demostración con empresas de ejemplo.">
 <meta property="og:title" content="Descargar · VeriFree">
-<meta property="og:description" content="Descarga VeriFree, gratis salvo emitir facturas, o la demostración para probar a emitir, sin instalar nada. Para Windows 10 y 11.">
+<meta property="og:description" content="Descarga VeriFree, gratis salvo emitir facturas, para Windows 10 y 11. Y, si quieres verlo antes en marcha, la demostración con empresas de ejemplo.">
 <meta property="og:image" content="https://verifree.es/icono.png">
 <meta property="og:url" content="https://verifree.es/descargar.html">
 <link rel="canonical" href="https://verifree.es/descargar.html">
@@ -70,13 +70,13 @@
     <div class="marco">
       <a class="volver" href="./">← Volver al inicio</a>
       <h1>Descarga VeriFree</h1>
-      <p>Para Windows 10 y 11 de 64 bits, sin registrarte. Todo es gratis salvo emitir facturas, que pide la Licencia Oficial, y se usa con sus <a href="uso.html">condiciones de uso</a>. Para probar a emitir antes de comprarla, la demostración.</p>
+      <p>Para Windows 10 y 11 de 64 bits, sin registrarte. Todo es gratis salvo emitir facturas, que pide la Licencia Oficial, y se usa con sus <a href="uso.html">condiciones de uso</a>.</p>
     </div>
   </section>
 
   <section class="seccion">
     <div class="marco">
-      <div class="planes">
+      <div class="planes planes-uno">
         <article class="plan plan-destacado" id="verifree">
           <div class="plan-lema">El programa · Gratis salvo emitir</div>
           <div class="plan-cabecera">
@@ -89,31 +89,14 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Todo el programa, sin límite de empresas, y sin conexión salvo para enviar a la AEAT.</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Para emitir, la Licencia Oficial de cada empresa: te llega por correo al comprarla y se carga en el mismo programa.</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Cómo se usa, en el <a href="manual.html">manual</a>.</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>El instalador todavía no está publicado: mientras, pruébalo con la demostración.</span></li>
           </ul>
           <div class="acciones">
-            <a class="btn btn-primario" href="#probar">Probar la demostración</a>
+            <a class="btn btn-primario" href="https://github.com/verifree/verifree/releases/latest/download/VeriFree-instalador.exe">Descargar VeriFree</a>
             <a class="plan-enlace" href="precios.html#planes">Comprar licencia</a>
           </div>
         </article>
-
-        <article class="plan" id="demostracion">
-          <div class="plan-lema">Probar a emitir · Sin instalar nada</div>
-          <div class="plan-cabecera">
-            <h3>La demostración</h3>
-            <p>VeriFree con empresas ficticias, para probar a emitir facturas antes de comprar la licencia.</p>
-          </div>
-          <div class="plan-cifra">Gratis <span class="plan-periodo">sin límite de tiempo</span></div>
-          <div class="plan-iva">ZIP para Windows · <a href="#probar">Cómo abrirla</a></div>
-          <ul class="plan-beneficios">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Haz facturas, rectifícalas, anúlalas y mira su PDF.</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>No envía nada a la AEAT: lo que sale va marcado como demostración y no tiene validez.</span></li>
-          </ul>
-          <div class="acciones">
-            <a class="btn btn-secundario" href="https://github.com/verifree/verifree-web/releases/download/demostracion/VeriFree-Demostracion.zip" download>Descargar la demostración</a>
-          </div>
-        </article>
       </div>
+      <p class="planes-nota">¿Prefieres verlo antes en marcha? La <a href="#probar">demostración</a> trae dos empresas de ejemplo, una autónoma que factura y una sociedad con dos años de contabilidad, y deja probar a emitir sin licencia.</p>
     </div>
   </section>
 
@@ -147,7 +130,7 @@
         <p>Comprobar en PowerShell: <code><span class="sin-corte">Get-FileHash</span> <span class="sin-corte">.\VeriFree-instalador.exe</span> <span class="sin-corte">-Algorithm SHA256</span></code></p>
 
         <h2 id="probar">La demostración</h2>
-        <p>VeriFree con empresas ficticias, para probar a emitir antes de comprar la licencia, sin instalar nada y sin límite de tiempo: haz facturas, rectifícalas, anúlalas y mira su PDF, y prueba los presupuestos, las recurrentes y las remesas SEPA. No envía nada a la AEAT: lo que sale va marcado como demostración y no tiene validez.</p>
+        <p>VeriFree con dos empresas ficticias ya en marcha, una autónoma que factura y una sociedad con dos años de contabilidad, sin instalar nada y sin límite de tiempo. Prueba a emitir antes de comprar la licencia: haz facturas, rectifícalas, anúlalas y mira su PDF, y prueba los presupuestos, las recurrentes y las remesas SEPA. Y mira cómo queda todo llevado: el diario, el cierre, los modelos y los libros. No envía nada a la AEAT: lo que sale va marcado como demostración y no tiene validez.</p>
         <p class="texto-boton"><a class="btn btn-primario" href="https://github.com/verifree/verifree-web/releases/download/demostracion/VeriFree-Demostracion.zip" download>Descargar la demostración</a> <span>ZIP para Windows</span></p>
         <h3>Cómo abrirla</h3>
         <ol>

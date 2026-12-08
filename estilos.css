@@ -3377,6 +3377,8 @@ p.aviso {
 /* Los botones de las tarjetas de Precios, del mismo ancho y centrados, no de lado a lado */
 .planes .plan > .btn { width: 17rem; max-width: 100%; justify-self: center; }
 @media (max-width: 480px) { .planes .plan > .btn { width: 19rem; padding-inline: 1rem; } }
+/* Descargar: una sola tarjeta, la del programa, centrada */
+.planes-uno, .planes-uno + .planes-nota { grid-template-columns: minmax(0, 1fr); max-width: 40rem; margin-inline: auto; }
 /* Descargar: tres tarjetas en una pieza (Contabilidad, la demostración y Facturación) */
 .planes-tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .plan-contabilidad + .plan-libre { border-left: 0; }

@@ -33,7 +33,8 @@ frecuentes. Las guías explican VERI*FACTU con las fuentes oficiales.
   balance, cierre del ejercicio y libros para el Registro Mercantil.
 - [Precios](https://verifree.es/precios.html): qué es gratis, qué incluye la Licencia Oficial y el descuento desde la
   segunda licencia.
-- [Descargar](https://verifree.es/descargar.html): el programa y la demostración para probar a emitir sin licencia.
+- [Descargar](https://verifree.es/descargar.html): el programa, gratis salvo emitir, y la demostración con dos empresas
+  de ejemplo, para verlo en marcha y probar a emitir sin licencia.
 - [Contacto](https://verifree.es/contacto.html): teléfono, WhatsApp y correo.
 
 ## Guías sobre VERI*FACTU
