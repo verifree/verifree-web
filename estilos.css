@@ -3379,6 +3379,9 @@ p.aviso {
 @media (max-width: 480px) { .planes .plan > .btn { width: 19rem; padding-inline: 1rem; } }
 /* Descargar: una sola tarjeta, la del programa, centrada */
 .planes-uno, .planes-uno + .planes-nota { grid-template-columns: minmax(0, 1fr); max-width: 40rem; margin-inline: auto; }
+/* Descargar: la demostración, debajo, con su botón en segundo plano */
+.nota-demostracion { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.nota-demostracion p { margin: 0; }
 /* Descargar: tres tarjetas en una pieza (Contabilidad, la demostración y Facturación) */
 .planes-tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .plan-contabilidad + .plan-libre { border-left: 0; }
