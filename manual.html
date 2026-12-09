@@ -315,10 +315,11 @@
         <p>Con el módulo Nóminas. Se anotan las nóminas que hace tu gestoría, una por trabajador y mes, como vienen en el papel: VeriFree no las calcula. Sus retenciones van solas al 111 y al 190.</p>
         <h3>Trabajadores</h3>
         <p>A quienes se anotan las nóminas, con su nombre y apellidos, su NIF (el DNI o, si es extranjero, el NIE) y, cuando deja la empresa, su fecha de baja. No están en Clientes y proveedores: sus datos solo los usan sus nóminas y los modelos de sus retenciones. Uno con nóminas no se borra: se le pone la fecha de baja.</p>
+        <p>Los de baja de este año siguen en la lista, porque sus nóminas cuentan en los modelos del año. Los de baja de años anteriores no salen, ni en la lista ni al anotar una nómina; para verlos, marca <strong>Ver también los de baja de años anteriores</strong>, que sale si hay alguno.</p>
         <h3>Nóminas</h3>
         <p>Las del año elegido, con el devengado, la Seguridad Social del trabajador, el IRPF, el líquido y la Seguridad Social de la empresa de cada una. <strong>Nueva nómina</strong> trae los importes de la última de ese trabajador, para cambiar lo que varíe:</p>
         <ul>
-          <li><strong>El trabajador y el mes</strong> de la nómina; lo apuntado va al último día del mes.</li>
+          <li><strong>El trabajador y el mes</strong> de la nómina; lo apuntado va al último día del mes. En el desplegable salen los trabajadores que seguían en la empresa el año elegido: para anotar una nómina de un año anterior, elige antes el año.</li>
           <li><strong>Total devengado:</strong> el bruto, todo lo devengado en el mes.</li>
           <li><strong>Seguridad Social del trabajador:</strong> la suma de lo que se le descuenta por contingencias comunes, desempleo, formación profesional y MEI.</li>
           <li><strong>Retención del IRPF.</strong></li>
@@ -375,6 +376,7 @@
       <section id="contactos">
         <h2>9. Clientes y proveedores</h2>
         <p>Una sola lista para clientes y proveedores, para no escribir sus datos cada vez: al hacer una factura, emitida o recibida, se buscan por el nombre o el NIF. Que sea cliente, proveedor o las dos cosas sale de sus facturas: no se elige.</p>
+        <p>La lista enseña a los que tienen alguna operación este año o el anterior, que todavía cuenta en los modelos anuales que se presentan este, y a los que aún no tienen ninguna. Los demás se ven con la casilla <strong>Ver también los que no tienen operaciones…</strong>, que sale si hay alguno. Al buscar se encuentran todos, en la lista y al escribir el cliente de una factura: si vuelve uno antiguo, no hace falta darlo de alta otra vez.</p>
         <ul>
           <li><strong>Nuevo contacto</strong> o <strong>Abrir la ficha</strong> la abren a página completa: sus datos fiscales, su email (para enviarle las facturas), su forma de pago y, si paga por domiciliación, su IBAN. Si cobras con remesas, debajo va su <strong>orden de domiciliación</strong>: la referencia (si la dejas vacía, su NIF) y la fecha en que el cliente la firmó. Mientras no tenga esa fecha, la orden está sin firmar y sus facturas no entran en las remesas. Si aún no la tiene, <strong>Orden para firmar</strong> te da el modelo de la banca española, relleno, para imprimirlo. La provincia sale sola del código postal. Para uno de otro país, el enlace del documento extranjero pide el país y el número.</li>
           <li>Se puede guardar aunque le falten datos y completarlo después. Si facturas con VeriFree, a la derecha se dice <strong>Para facturarle falta</strong>: lo que pide una factura y se exige al emitirla.</li>
@@ -486,7 +488,7 @@
         </figure>
 
         <h3 id="plan">Plan contable</h3>
-        <p>Las subcuentas de tu empresa, agrupadas por la cuenta del plan de la que cuelgan, con cuántos apuntes tiene cada una. Se buscan por código, nombre o NIF. Se crean solas al apuntar, así que aquí casi solo se consultan y se corrigen: <strong>Ver el mayor</strong> (también con doble clic), <strong>Cambiar…</strong>, <strong>Nueva subcuenta</strong> y <strong>Borrar…</strong>, solo de las que no tienen apuntes. El NIF y la provincia de un cliente o un proveedor se ven en gris: se cambian en su ficha, con <strong>Cambiar en su ficha</strong>.</p>
+        <p>Las subcuentas de tu empresa, agrupadas por la cuenta del plan de la que cuelgan, con cuántos apuntes tiene cada una. Se buscan por código, nombre o NIF. Se crean solas al apuntar, así que aquí casi solo se consultan y se corrigen: <strong>Ver el mayor</strong> (también con doble clic), <strong>Cambiar…</strong>, <strong>Nueva subcuenta</strong> y <strong>Borrar…</strong>, solo de las que no tienen apuntes. El NIF y la provincia de un cliente o un proveedor se ven en gris: se cambian en su ficha, con <strong>Cambiar en su ficha</strong>. Si hay subcuentas sin ningún apunte, arriba sale <strong>Borrar las subcuentas sin apuntes…</strong>, con cuántas son. Antes de confirmar te enseña la lista entera, y las borra de una vez salvo la elegida para una cuenta en <strong>Empresa › Cuentas del banco</strong>. Si más adelante hace falta una, se crea sola al elegirla en un asiento.</p>
         <p><strong>Si eres autónomo</strong>, cada gasto o ingreso tiene su <strong>concepto en la renta</strong>, el que usan el 130 y tus libros de ingresos y gastos. De entrada, el de su cuenta del plan. Cámbialo en la subcuenta cuando haga falta: por ejemplo, tu cuota de autónomo es «Seguridad Social del titular».</p>
 
         <h3 id="cierre">Cierre del ejercicio</h3>
