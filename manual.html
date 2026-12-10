@@ -149,17 +149,17 @@
 
         <h3 id="factura">Hacer una factura</h3>
         <p>Las facturas se preparan en un borrador y se emiten cuando están bien. Un borrador se puede cambiar cuantas veces quieras; una factura emitida, no.</p>
-        <p>Pulsa <strong>Nueva factura</strong>, en Facturas emitidas, en Borradores o en la ficha de un cliente. También puedes partir de una factura ya emitida: búscala (por ejemplo, por su concepto) y pulsa <strong>Reutilizar</strong>. Te sirve de plantilla para facturar lo mismo a otro cliente.</p>
+        <p>Pulsa <strong>Nueva factura</strong>, en Facturas emitidas, en Borradores o en la ficha de un cliente. También puedes partir de una factura ya emitida: búscala (por ejemplo, por su descripción) y pulsa <strong>Reutilizar</strong>. Te sirve de plantilla para facturar lo mismo a otro cliente.</p>
         <p>El editor va en una columna, en el orden de la factura:</p>
         <ol>
           <li><strong>Cliente:</strong> búscalo en Clientes y proveedores por su nombre, su NIF o su población, o pulsa <strong>Escribir un cliente nuevo</strong>. Elegido, sale en resumen. <strong>Corregir sus datos</strong> los cambia solo para esta factura, y <strong>Guardar en Clientes y proveedores</strong> guarda uno nuevo, con su forma de pago, para buscarlo la próxima vez.</li>
           <li><strong>Pago y retención:</strong> la forma de pago sale de la ficha del cliente, y la retención de IRPF, de su última factura; puedes cambiarlas para esta. La retención es de toda la factura: «Sin IRPF» o el tipo que te practique el cliente.</li>
           <li><strong>Serie y fechas:</strong> la serie, la fecha de la operación (vacía, es la de la emisión) y el vencimiento, en días desde la emisión (vacío, al contado). Casi nunca se tocan: salen en resumen, con <strong>Corregir</strong>.</li>
-          <li><strong>Detalle:</strong> la descripción de la factura, con <strong>Cambiar</strong> (vacía, se usan las de los conceptos), y los conceptos: descripción, cantidad, precio e IVA.</li>
+          <li><strong>Detalle:</strong> la descripción de la factura, con <strong>Cambiar</strong> (vacía, se usan las de las líneas), y las líneas: descripción, cantidad, precio e IVA.</li>
         </ol>
         <p>A la derecha ves los totales y, en <strong>Para emitir falta</strong>, lo que falta («Falta el NIF del cliente»…). Cuando no falta nada, pone <strong>Listo para emitir</strong>.</p>
         <figure class="captura">
-          <img src="capturas/editor-factura.png" alt="Editor de una factura: el cliente en resumen, la serie y las fechas, los conceptos y, a la derecha, los totales y «Listo para emitir»" width="1920" height="1140" loading="lazy">
+          <img src="capturas/editor-factura.png" alt="Editor de una factura: el cliente en resumen, la serie y las fechas, las líneas y, a la derecha, los totales y «Listo para emitir»" width="1920" height="1140" loading="lazy">
           <figcaption>Datos de ejemplo.</figcaption>
         </figure>
         <p><strong>Guardar en Borradores</strong> la deja en Borradores, para terminarla o emitirla más tarde. Para salir, el enlace de arriba vuelve a la pantalla de la que viniste y te pregunta si hay cambios sin guardar; <strong>Descartar…</strong> la deja sin guardar. <strong>Vista previa</strong> muestra el PDF del borrador con la marca de agua «BORRADOR»: es un documento interno. Para dar al cliente algo antes de facturar, haz un <a href="#presupuestos">presupuesto o una factura proforma</a>.</p>
@@ -168,7 +168,7 @@
         <p>En <strong>Borradores</strong> puedes marcar varios y emitirlos de una vez con <strong>Emitir marcados…</strong> (solo se emiten los que estén listos) o borrarlos con <strong>Borrar marcados…</strong>. <strong>Duplicar</strong> crea una copia de un borrador.</p>
 
         <h3 id="emitidas">Facturas emitidas</h3>
-        <p>Las facturas del periodo que elijas, con sus totales arriba: base imponible, IVA repercutido, retención de IRPF y <strong>total a cobrar</strong>, lo que pagan tus clientes. Cada factura cuenta en el periodo de su fecha de operación; en el de su emisión, si es otro, sale en gris. El buscador busca cada palabra en el número, el nombre o el NIF del cliente, la descripción y los conceptos, y un importe en la base, el total o lo que paga el cliente («1089» encuentra de 1.089,00 a 1.089,99 €). Si no encuentra nada en el periodo, <strong>Ver todas las fechas</strong> busca en todas. Un desplegable filtra por forma de pago, y la casilla de los avisos deja solo las que la AEAT ha rechazado o ha aceptado con errores.</p>
+        <p>Las facturas del periodo que elijas, con sus totales arriba: base imponible, IVA repercutido, retención de IRPF y <strong>total a cobrar</strong>, lo que pagan tus clientes. Cada factura cuenta en el periodo de su fecha de operación; en el de su emisión, si es otro, sale en gris. El buscador busca cada palabra en el número, el nombre o el NIF del cliente, la descripción de la factura y la de sus líneas, y un importe en la base, el total o lo que paga el cliente («1089» encuentra de 1.089,00 a 1.089,99 €). Si no encuentra nada en el periodo, <strong>Ver todas las fechas</strong> busca en todas. Un desplegable filtra por forma de pago, y la casilla de los avisos deja solo las que la AEAT ha rechazado o ha aceptado con errores.</p>
         <p>Cada factura sale con sus rectificativas en un bloque. Plegado, el bloque enseña solo lo que suma en el periodo; la flecha despliega el resto, como la factura sustituida o las de otros periodos. Una factura anulada va con su anulación, en gris y sin sumar.</p>
         <figure class="captura">
           <img src="capturas/verifree-ventas.png" alt="Facturas emitidas del mes, con los totales arriba y los botones de la factura elegida al pie" width="1920" height="1140" loading="lazy">
@@ -183,7 +183,7 @@
           <dt>Guardar firmada</dt>
           <dd><strong>PDF firmado…</strong> guarda el PDF firmado con tu certificado, y <strong>Factura electrónica (XML)…</strong>, la factura electrónica firmada. Ver <a href="#electronica">Factura electrónica</a>.</dd>
           <dt>Reutilizar</dt>
-          <dd>Una factura nueva con el mismo cliente, los mismos conceptos y el mismo pago, para cambiar lo que haga falta.</dd>
+          <dd>Una factura nueva con el mismo cliente, las mismas líneas y el mismo pago, para cambiar lo que haga falta.</dd>
           <dt>Rectificar</dt>
           <dd>Ver <a href="#rectificar">Rectificar y anular</a>.</dd>
           <dt>Marcar cobrada… y Devuelto…</dt>
@@ -196,7 +196,7 @@
         <p>Arriba, <strong>Ver el listado</strong> saca en PDF las facturas como las ves, con sus totales y el desglose por tipo de IVA, siempre con todas las del periodo, también las plegadas. Si no llevas los impuestos, <strong>Exportar libro…</strong> guarda el libro registro de facturas expedidas en el formato de la AEAT, para tu asesoría; con ellos, los libros están en <a href="#libros">Obligaciones › Libros registro</a>.</p>
 
         <h3 id="rectificar">Rectificar y anular</h3>
-        <p><strong>Rectificar</strong> abre un borrador con la factura tal como está: corrígela y elige en <strong>Cómo se emite</strong> si va por sustitución o por diferencias (cada forma dice cuándo conviene). Por sustitución se emite la factura entera, corregida. Por diferencias, los conceptos pasan a ser solo lo que cambia: una fila por concepto de la factura (en gris, los que no cambian), con «Abono» o «Cargo» según reste o sume; lo que se devuelve o se descuenta lleva el precio en negativo. La causa y el motivo se ponen solos según lo que corrijas, y puedes añadir una explicación para el cliente.</p>
+        <p><strong>Rectificar</strong> abre un borrador con la factura tal como está: corrígela y elige en <strong>Cómo se emite</strong> si va por sustitución o por diferencias (cada forma dice cuándo conviene). Por sustitución se emite la factura entera, corregida. Por diferencias, las líneas pasan a ser solo lo que cambia: una por cada línea de la factura (en gris, las que no cambian), con «Abono» o «Cargo» según reste o sume; lo que se devuelve o se descuenta lleva el precio en negativo. La causa y el motivo se ponen solos según lo que corrijas, y puedes añadir una explicación para el cliente.</p>
         <p><strong>Anular…</strong> es para una factura que no debió emitirse, sobre todo si el cliente aún no la tiene. La anulación también se envía a la AEAT, y lo apuntado de la factura en tus libros se deshace. Si la factura es de un trimestre anterior, deja de contar en él: si ya lo declaraste, hay que corregir esa declaración.</p>
 
         <h3 id="otro-programa">Facturas de otro programa</h3>
@@ -231,7 +231,7 @@
         <ul>
           <li>El cliente, de Clientes y proveedores. Su forma de pago es la de su ficha, y su retención, la de su última factura.</li>
           <li>La descripción de la factura, la serie y el periodo que se factura: semana, quincena, mes, trimestre o año. El periodo solo decide qué ponen los comodines <code>{periodo}</code> y <code>{periodo pasado}</code>, que se insertan con <strong>Este periodo</strong> y <strong>El periodo pasado</strong> donde esté el cursor. Al emitir se cambian por el periodo del día de la emisión: «Mantenimiento de {periodo}» sale como «Mantenimiento de noviembre de 2026».</li>
-          <li>Los conceptos, como en una factura, y si vence a unos días de emitirla.</li>
+          <li>Las líneas, como en una factura, y si vence a unos días de emitirla.</li>
           <li>A la derecha, <strong>Así saldría hoy</strong>.</li>
         </ul>
         <figure class="captura">
@@ -299,7 +299,7 @@
         <h3 id="rectificativas-recibidas">Rectificativas recibidas</h3>
         <p><strong>Rectificar…</strong> pregunta cómo viene la rectificativa y abre una factura nueva del mismo proveedor, enlazada a la que rectifica:</p>
         <ul>
-          <li><strong>Por diferencias:</strong> lleva solo lo que cambia (un abono de 200 €, por ejemplo). Salen los conceptos de la original sin importes, y escribes lo que cambia; lo que baja, en negativo.</li>
+          <li><strong>Por diferencias:</strong> lleva solo lo que cambia (un abono de 200 €, por ejemplo). Salen las líneas de la original sin importes, y escribes lo que cambia; lo que baja, en negativo.</li>
           <li><strong>Por sustitución:</strong> lleva la factura entera, como queda. Salen las líneas de la original, para dejarlas como vienen en la nueva. Al guardarla, lo apuntado lleva también la original al revés, así que queda la diferencia, que es lo que cuenta en el IVA. En el libro, la sustituida sale en negativo y detrás la rectificativa.</li>
         </ul>
         <p>Una rectificativa recibida corrige el IVA en el trimestre en que la recibes, sin tocar la original. Las rectificativas, emitidas y recibidas, van aparte en el 303 y el 390, en sus casillas.</p>
