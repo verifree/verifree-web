@@ -130,7 +130,8 @@
         <p><strong>En el mismo equipo,</strong> vuelve a instalarlo: desinstalar quita el programa, nunca tus datos, y los encontrarás como estaban.</p>
         <p><strong>En un equipo nuevo,</strong> haz antes una copia en <strong>Empresa › Copias de seguridad</strong>. Instala VeriFree en el nuevo y, al abrirlo, pulsa <strong>Restaurar una copia…</strong> en vez de crear la empresa. Tu licencia va en la copia; tu certificado digital, no: hay que volver a instalarlo en ese equipo. Más detalle en <a href="manual.html#copias">Copias de seguridad</a>.</p>
         <h3>Comprueba que el archivo es el original</h3>
-        <p>Cada instalador oficial tiene su huella SHA-256 pública. Si coincide, el archivo no ha sido alterado. En las notas de publicación de cada versión oficial están su huella y su declaración responsable firmada.</p>
+        <p>Cada instalador oficial tiene su huella SHA-256 pública. Si coincide, el archivo no ha sido alterado. En las <a href="https://github.com/verifree/verifree/releases">notas de publicación</a> de cada versión oficial están su huella y su declaración responsable. El instalador va firmado por VeriFree, S.L.: al abrirlo, Windows enseña <strong>Editor comprobado: VERIFREE SL</strong>.</p>
+        <p>Versión 2026.12.10, instalador <span class="ruta">VeriFree-instalador.exe</span>: <code class="huella-valor">8C1698F45612FF345C5A3AD58EC96B4193F49CDE67D47B16F5AD60577CB1ABAD</code></p>
         <p>Comprobar en PowerShell: <code><span class="sin-corte">Get-FileHash</span> <span class="sin-corte">.\VeriFree-instalador.exe</span> <span class="sin-corte">-Algorithm SHA256</span></code></p>
 
         <h2 id="probar">La demostración</h2>

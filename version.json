@@ -1,0 +1,11 @@
+{
+  "Version": "2026.12.10",
+  "Fecha": "2026-12-10",
+  "Novedades": [
+    "Primera versión de VeriFree."
+  ],
+  "ExigidaPorLaAeat": false,
+  "Descarga": "https://github.com/verifree/verifree/releases/download/v2026.12.10/VeriFree-instalador.exe",
+  "Sha256": "8C1698F45612FF345C5A3AD58EC96B4193F49CDE67D47B16F5AD60577CB1ABAD",
+  "Firma": "CvpKxp8lddzHnvAUwNJomAn6jh2QdpmUsW/4FOmbvnW1Ugkl3eV6Z1oK1RCvdAasl1IFekPdlNSKnfJrChTrjw=="
+}
