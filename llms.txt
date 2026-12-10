@@ -27,8 +27,8 @@ frecuentes. Las guías explican VERI*FACTU con las fuentes oficiales.
   modelos, con su calendario, sin llevar contabilidad.
 - [Nóminas](https://verifree.es/nominas.html): las nóminas que hace la gestoría, anotadas; sus retenciones van al 111 y
   al 190, y sus pagos, a tesorería y contabilidad.
-- [Tesorería](https://verifree.es/tesoreria.html): cobros y pagos pendientes, el extracto del banco en Norma 43, la
-  previsión de los próximos tres meses y las remesas SEPA.
+- [Tesorería](https://verifree.es/tesoreria.html): cobros y pagos pendientes, la conciliación bancaria con el extracto en
+  Norma 43, la previsión de los próximos tres meses y las remesas SEPA.
 - [Contabilidad](https://verifree.es/contabilidad.html): asientos a partir de facturas, cobros y nóminas; diario,
   balance, cierre del ejercicio y libros para el Registro Mercantil.
 - [Precios](https://verifree.es/precios.html): qué es gratis, qué incluye la Licencia Oficial y el descuento desde la
