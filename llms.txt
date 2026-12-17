@@ -35,6 +35,7 @@ frecuentes. Las guías explican VERI*FACTU con las fuentes oficiales.
   segunda licencia.
 - [Descargar](https://verifree.es/descargar.html): el programa, gratis salvo emitir, y la demostración con dos empresas
   de ejemplo, para verlo en marcha y probar a emitir sin licencia.
+- [Novedades](https://verifree.es/novedades.html): las versiones publicadas, con su fecha y lo que trae cada una.
 - [Contacto](https://verifree.es/contacto.html): teléfono, WhatsApp y correo.
 
 ## Guías sobre VERI*FACTU
